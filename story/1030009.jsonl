@@ -1,7 +1,7 @@
 {"cmd": "title", "args": ["妮諾 第9話"]}
 {"cmd": "outline", "args": ["{0}迎接機關人偶作為新的家臣。雖然機關人偶的工作能力十分優秀，但卻沒有辦法理解人心。妮諾看著他的身影反思，對家臣來說，一顆體貼的心是不可或缺的。"]}
 {"cmd": "background", "args": ["500020"]}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
 {"cmd": "situation", "args": ["新任家臣"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
@@ -17,11 +17,13 @@
 {"cmd": "chara_full", "args": ["103011", "C", "2"]}
 {"cmd": "fadein", "args": ["103011", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M216", "0", "0", "1"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_000"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "pop", "args": ["103011"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_hard_01"]}
 {"cmd": "print", "args": ["妮諾", "嘿，"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["妮諾", "將軍！"]}
@@ -51,13 +53,14 @@
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["103011", "30"]}
 {"cmd": "chara_full", "args": ["103011", "LC", "1"]}
-{"cmd": "chara_full", "args": ["111", "RC", "1"]}
+{"cmd": "chara_full", "args": ["111", "RC", "3"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_002"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["？？？", "…………"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -71,7 +74,9 @@
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["妮諾", "是何許人也？"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "\n難道是"]}
+{"cmd": "print", "args": ["妮諾", "\n"]}
+{"cmd": "face", "args": ["103011", "4"]}
+{"cmd": "print", "args": ["妮諾", "難道是"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "走失的小孩嗎？"]}
 {"cmd": "touch", "args": []}
@@ -82,6 +87,7 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_004"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "pop", "args": ["103011"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_hard_01"]}
 {"cmd": "print", "args": ["妮諾", "什、"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "什、"]}
@@ -92,31 +98,32 @@
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_005"]}
 {"cmd": "face", "args": ["103011", "1"]}
-{"cmd": "print", "args": ["妮諾", "桃栗三年"]}
+{"cmd": "print", "args": ["妮諾", "桃栗三年，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "柿八年……"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["妮諾", "\n終於"]}
+{"cmd": "print", "args": ["妮諾", "\n將軍終於"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "找到第二個家臣了嗎！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_006"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "nod", "args": ["111"]}
-{"cmd": "print", "args": ["家臣", "請多指教，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["家臣", "請多指導，"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["家臣", "同胞妮諾閣下。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["家臣", "\n從現在起，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["家臣", "我將作為一名家臣盡心盡力。"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["家臣", "我將作為一名家臣盡心盡力是也非也。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_007"]}
 {"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "emotion", "args": ["question1_R", "103011", "110", "510", "se_adv_emote_question_01"]}
 {"cmd": "print", "args": ["妮諾", "唔……？"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "這種說話方式……"]}
@@ -127,7 +134,7 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "他不會使用"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["妮諾", "正確的用字遣詞嗎？"]}
+{"cmd": "print", "args": ["妮諾", "正確的用字遣詞是也是也？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
@@ -149,26 +156,26 @@
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "身為家臣，"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "對將軍使用無禮的用字遣詞"]}
+{"cmd": "print", "args": ["妮諾", "對將軍使用"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["妮諾", "是不可原諒的。"]}
+{"cmd": "print", "args": ["妮諾", "無禮的用字遣詞是不可原諒的。"]}
 {"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
 {"cmd": "face", "args": ["103011", "1"]}
-{"cmd": "print", "args": ["妮諾", "所以你要特別留意，"]}
+{"cmd": "print", "args": ["妮諾", "所以，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "不要"]}
+{"cmd": "print", "args": ["妮諾", "你要特別留意"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "出差錯了！"]}
+{"cmd": "print", "args": ["妮諾", "不要出差錯了是也！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_010"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "nod", "args": ["111"]}
 {"cmd": "print", "args": ["家臣", "遵命。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["家臣", "\n我會竭盡所能，將將軍擺在第一順位。"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["家臣", "\n我會竭盡所能，將將軍擺在第一順位者也。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
@@ -191,8 +198,10 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "多加包容了。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "choice", "args": ["其實他是機關人偶喔。", "2"]}
 {"cmd": "tag", "args": ["2"]}
+{"cmd": "bgm", "args": ["bgm_M113_Ver2"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_013"]}
@@ -215,41 +224,39 @@
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_014"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "喀噠喀噠……"]}
 {"cmd": "shake", "args": ["111"]}
-{"cmd": "wait", "args": ["1"]}
+{"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n正是如此。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "我是"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "機關人偶。"]}
+{"cmd": "wait", "args": ["40"]}
+{"cmd": "print", "args": ["機關人偶家臣", "我、機關人偶是也。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_015"]}
-{"cmd": "face", "args": ["111", "1"]}
-{"cmd": "print", "args": ["機關人偶家臣", "將軍"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "在造訪大江戶町時，我們相遇了是也。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "\n打造出我的人"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "face", "args": ["111", "3"]}
+{"cmd": "print", "args": ["機關人偶家臣", "將軍在造訪大江戶町時"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["機關人偶家臣", "，我們相遇了也是也。"]}
+{"cmd": "wait", "args": ["45"]}
+{"cmd": "print", "args": ["機關人偶家臣", "\n打造出我的人，"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "將我交付給了將軍。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_016"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "當時，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "我也聽聞了關於同胞妮諾閣下的事。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["機關人偶家臣", "他也聽聞了關於同胞妮諾閣下的事。"]}
+{"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n他要我協助你們兩位，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "在將軍統一天下的道路上"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "助他一臂之力。"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["機關人偶家臣", "助將軍一臂之力統一天下，"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "print", "args": ["機關人偶家臣", "如此也。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
@@ -300,25 +307,27 @@
 {"cmd": "print", "args": ["妮諾", "走吧。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "我們馬上出發"]}
-{"cmd": "wait", "args": ["25"]}
+{"cmd": "wait", "args": ["27"]}
 {"cmd": "print", "args": ["妮諾", "去打擊邪惡！"]}
 {"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["妮諾", "\n擇日不如撞日是也！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "fadeout", "args": ["111", "30"]}
 {"cmd": "chara_full", "args": ["611", "R", "6"]}
-{"cmd": "se", "args": ["se_adv_step_dirt_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["RC", "R", "45"]}
 {"cmd": "fadein", "args": ["611", "45"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M129_NoB", "0", "0", "1"]}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_021"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "print", "args": ["老奶奶", "那個～"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "方便跟你們問個路嗎……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -341,8 +350,8 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_023"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "我想去玩具店。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "\n但我好像在半路把路線圖搞丟了……"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "print", "args": ["老奶奶", "\n但我好像在半路把畫著地圖的紙搞丟了……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
@@ -373,58 +382,63 @@
 {"cmd": "print", "args": ["妮諾", "傷腦筋了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "fadeout", "args": ["611", "30"]}
-{"cmd": "chara_full", "args": ["103011", "L", "1"]}
-{"cmd": "chara_full", "args": ["111", "C", "1"]}
-{"cmd": "chara_full", "args": ["611", "R", "1"]}
+{"cmd": "fadeout_all", "args": ["30"]}
+{"cmd": "chara_full", "args": ["103011", "L", "6"]}
+{"cmd": "chara_full", "args": ["111", "C", "3"]}
+{"cmd": "chara_full", "args": ["611", "R", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_026"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "喀噠喀噠……"]}
 {"cmd": "shake", "args": ["111"]}
-{"cmd": "wait", "args": ["1"]}
+{"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "蘭德索爾城鎮一帶的地理位置"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["機關人偶家臣", "已學習完畢。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "\n因此，我知道所在之處。"]}
+{"cmd": "wait", "args": ["45"]}
+{"cmd": "print", "args": ["機關人偶家臣", "\n因此，我知道所在之處是也喔。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_027"]}
-{"cmd": "face", "args": ["103011", "1"]}
-{"cmd": "pop", "args": ["103011"]}
+{"cmd": "face", "args": ["103011", "2"]}
+{"cmd": "emotion", "args": ["twinkle1_R", "103011", "-135", "475", "se_adv_emote_twinkle_01"]}
 {"cmd": "print", "args": ["妮諾", "什麼！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "太優秀了是也！"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "\n快點，"]}
+{"cmd": "print", "args": ["妮諾", "\n"]}
+{"cmd": "face", "args": ["103011", "1"]}
+{"cmd": "print", "args": ["妮諾", "快點，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["妮諾", "快告訴這位婦人吧！"]}
+{"cmd": "bgm", "args": ["stop", "3.8", "1"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M274"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_028"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "從這裡往前直走，在盡頭右轉，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "接著在第二個路口左轉。"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n直走10分鐘左右以後，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "會看見一間紅色屋頂的麵包店。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n在那間店拐彎，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "就會看見目的地的玩具店在正前方了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_029"]}
 {"cmd": "face", "args": ["103011", "1"]}
+{"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "噢……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
@@ -434,21 +448,21 @@
 {"cmd": "print", "args": ["老奶奶", "哎呀，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["老奶奶", "真感謝你……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "不過，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["老奶奶", "你說得那麼快，有些地方我聽得不是很清楚……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_031"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "那我再重複一次。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n從這裡往前直走，在盡頭右轉，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "接著在第二個路口──"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -481,13 +495,13 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_034"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "是呀。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "那樣我也會比較放心。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "如果不會太麻煩你們的話，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "希望你們可以幫這個忙。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["當然沒問題。", "4"]}
@@ -510,13 +524,13 @@
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_036"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "啟程。"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n噠噠噠……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "se", "args": ["se_adv_step_dirt_run_go_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_run_go_01"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "chara_full", "args": ["103011", "LC", "6"]}
 {"cmd": "chara_full", "args": ["611", "RC", "6"]}
@@ -546,7 +560,7 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_039"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "哎呀……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "以我的腳程恐怕是追不上了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -564,6 +578,7 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_041"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "nod", "args": ["103011"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["妮諾", "快走吧……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "趁著還沒跟丟，"]}
@@ -571,6 +586,7 @@
 {"cmd": "print", "args": ["妮諾", "我們也出發吧！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
@@ -582,12 +598,13 @@
 {"cmd": "amb", "args": ["amb_adv_town_day_01"]}
 {"cmd": "chara_full", "args": ["103011", "L", "1"]}
 {"cmd": "chara_full", "args": ["611", "C", "1"]}
-{"cmd": "se", "args": ["se_adv_step_dirt_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "change", "args": ["RC", "C", "45"]}
 {"cmd": "fadein_all", "args": ["45"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M107", "0", "0", "1"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_042"]}
@@ -598,7 +615,7 @@
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["妮諾", "\n我們"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["妮諾", "已經走整路了，"]}
+{"cmd": "print", "args": ["妮諾", "走了那麼久，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "print", "args": ["妮諾", "應該休息一下是也！"]}
@@ -610,7 +627,7 @@
 {"cmd": "print", "args": ["老奶奶", "好呀，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["老奶奶", "那就太好了。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "不過，"]}
@@ -667,9 +684,9 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_047"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "呵呵。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "真是個有意思的姑娘。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["老奶奶", "真是個有意思的小姑娘。"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["老奶奶", "\n看來我可以當作趣事跟孫子分享呢。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
@@ -677,13 +694,13 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_048"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "其實啊，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "因為我孫子的生日快到了，今天是來買他的生日禮物的。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["85"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "我求助的對象是你們，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "真是萬幸啊。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -704,13 +721,13 @@
 {"cmd": "vo", "args": ["vo_adv_1030009_050"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "print", "args": ["老奶奶", "噢，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["老奶奶", "這樣啊。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "耽誤你們太久，我也挺過意不去的，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["老奶奶", "我們出發吧。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -730,11 +747,11 @@
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_052"]}
-{"cmd": "face", "args": ["611", "1"]}
+{"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "我不要緊。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["老奶奶", "\n和妳聊著聊著，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "突然就有精神了呢。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -748,19 +765,22 @@
 {"cmd": "print", "args": ["妮諾", "那我們走吧！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
 {"cmd": "background", "args": ["500030"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
-{"cmd": "chara_full", "args": ["103011", "LC", "1"]}
-{"cmd": "chara_full", "args": ["111", "RC", "1"]}
-{"cmd": "fadein_all", "args": ["30"]}
+{"cmd": "chara_full", "args": ["103011", "L", "1"]}
+{"cmd": "chara_full", "args": ["111", "RC", "3"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "change", "args": ["LC", "L", "45"]}
+{"cmd": "fadein_all", "args": ["45"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M12"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_054"]}
@@ -775,16 +795,16 @@
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_055"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "喀噠喀噠……"]}
 {"cmd": "shake", "args": ["111"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "來的真晚啊，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "同胞妮諾閣下。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n家臣的職責難道不是在將軍抵達前"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n先確認好安全與否嗎？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
@@ -803,14 +823,14 @@
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_057"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "我們只要先行前往目的地，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "再發射狼煙告知就可以了。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "\n就算不用陪他們一起走，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "也能成功帶路。"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["機關人偶家臣", "再放出狼煙告知即可。"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "print", "args": ["機關人偶家臣", "\n就算不陪著同行，"]}
+{"cmd": "wait", "args": ["20"]}
+{"cmd": "print", "args": ["機關人偶家臣", "亦能成功帶路。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
@@ -822,35 +842,35 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "確實有道理。"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["妮諾", "\n你的想法也沒有錯……"]}
+{"cmd": "print", "args": ["妮諾", "\n雖然沒有錯……"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "face", "args": ["103011", "4"]}
+{"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "可是……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "chara_full", "args": ["611", "C", "1"]}
+{"cmd": "chara_full", "args": ["611", "C", "6"]}
 {"cmd": "fadein", "args": ["611", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_059"]}
+{"cmd": "face", "args": ["611", "6"]}
+{"cmd": "print", "args": ["老奶奶", "好了好了。"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["老奶奶", "你們兩位冷靜一點。"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "1"]}
-{"cmd": "print", "args": ["老奶奶", "好了、好了。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "你們兩個都冷靜一點。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "\n這不是順利抵達玩具店了嗎？"]}
+{"cmd": "print", "args": ["老奶奶", "這不是順利抵達玩具店了嗎？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1030009_060"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "好，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "那我就先去買──"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "哇呀！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["611", "30"]}
@@ -863,24 +883,43 @@
 {"cmd": "focus", "args": ["811:611"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "se", "args": ["se_adv_body_bump_01"]}
+{"cmd": "se", "args": ["se_adv_body_jump_01"]}
+{"cmd": "bgm", "args": ["stop", "2"]}
 {"cmd": "nod", "args": ["811"]}
 {"cmd": "shake", "args": ["611"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "focus", "args": ["611"]}
+{"cmd": "bust", "args": ["611", "0"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_061"]}
+{"cmd": "face", "args": ["611", "6"]}
+{"cmd": "print", "args": ["老奶奶", "哇呀！？"]}
+{"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_normal_01"]}
+{"cmd": "updown", "args": ["611", "0", "-150", "0.2"]}
+{"cmd": "fadeout", "args": ["611", "30"]}
+{"cmd": "se", "args": ["se_adv_bodyfall_02"]}
+{"cmd": "shake_loop", "args": []}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "shake_delete", "args": []}
+{"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M17", "0", "0", "1"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_061"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_062"]}
 {"cmd": "face", "args": ["811", "1"]}
 {"cmd": "print", "args": ["搶劫犯", "嘿嘿！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_run_go_01"]}
+{"cmd": "change", "args": ["R", "RC", "30"]}
 {"cmd": "fadeout", "args": ["811", "30"]}
-{"cmd": "chara_full", "args": ["103011", "LC", "6"]}
-{"cmd": "chara_full", "args": ["611", "RC", "4"]}
-{"cmd": "fadein_all", "args": ["30"]}
+{"cmd": "chara_full", "args": ["103011", "C", "6"]}
+{"cmd": "fadein", "args": ["103011", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_062"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_063"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "103011", "10", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["妮諾", "啊！"]}
@@ -892,41 +931,42 @@
 {"cmd": "print", "args": ["妮諾", "妳有沒有受傷呀！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
-{"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_063"]}
+{"cmd": "bust", "args": ["611", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_064"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "跌倒的時候，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "不小心傷到腳了……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "6"]}
-{"cmd": "print", "args": ["老奶奶", "比起這個，我的包……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["老奶奶", "比起這個，我的包包……"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["老奶奶", "我要給孫子買禮物的錢……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_064"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_065"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "將軍，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "麻煩你處理一下老婆婆的傷！"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
-{"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "我們"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["妮諾", "去把包包搶回來！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "fadeout", "args": ["611", "30"]}
+{"cmd": "fadeout", "args": ["103011", "30"]}
+{"cmd": "chara_full", "args": ["103011", "LC", "3"]}
 {"cmd": "chara_full", "args": ["111", "RC", "3"]}
-{"cmd": "fadein", "args": ["111", "30"]}
+{"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_065"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_066"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "走，"]}
 {"cmd": "wait", "args": ["25"]}
@@ -940,12 +980,12 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_066"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_067"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "明白。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "追捕惡徒，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "曉以大義。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
@@ -957,52 +997,69 @@
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["811", "C", "6"]}
 {"cmd": "fadein", "args": ["811", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_normal_01"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_067"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_068"]}
 {"cmd": "face", "args": ["811", "6"]}
 {"cmd": "nod", "args": ["811"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["搶劫犯", "呼、呼……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2.7", "1"]}
 {"cmd": "fadeout", "args": ["811", "30"]}
-{"cmd": "chara_full", "args": ["103011", "L", "3"]}
-{"cmd": "chara_full", "args": ["811", "RC", "6"]}
+{"cmd": "effect", "args": ["0032", "se_adv_transition_01"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "chara_full", "args": ["103011", "LC", "3"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "change", "args": ["LC", "L", "30"]}
-{"cmd": "fadein_all", "args": ["30"]}
+{"cmd": "change", "args": ["C", "LC", "30"]}
+{"cmd": "fadein", "args": ["103011", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M41"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_068"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_069"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "給我站住！"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["妮諾", "別想逃！！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "fadeout", "args": ["103011", "30"]}
+{"cmd": "effect", "args": ["0032", "se_adv_transition_01", "180"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "chara_full", "args": ["811", "C", "6"]}
+{"cmd": "fadein", "args": ["811", "30"]}
+{"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_069"]}
-{"cmd": "face", "args": ["811", "4"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_070"]}
+{"cmd": "face", "args": ["811", "6"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "811", "-20", "660", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["搶劫犯", "可惡！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["搶劫犯", "追兵來了嗎！"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["搶劫犯", "\n"]}
-{"cmd": "face", "args": ["811", "6"]}
-{"cmd": "print", "args": ["搶劫犯", "我怎麼能"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "print", "args": ["搶劫犯", "\n我怎麼能"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["搶劫犯", "就這樣被抓住！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "fadeout", "args": ["811", "30"]}
+{"cmd": "effect", "args": ["0032", "se_adv_transition_01"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "chara_full", "args": ["103011", "C", "6"]}
+{"cmd": "fadein", "args": ["103011", "30"]}
+{"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_070"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_071"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "print", "args": ["妮諾", "想得美！"]}
 {"cmd": "wait", "args": ["30"]}
@@ -1014,36 +1071,47 @@
 {"cmd": "print", "args": ["妮諾", "咻啪！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_explosion_small_01"]}
-{"cmd": "effect", "args": ["0010"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "background", "args": ["500890"]}
-{"cmd": "effect", "args": ["0014"]}
-{"cmd": "chara_full", "args": ["103011", "LC", "1"]}
-{"cmd": "chara_full", "args": ["811", "RC", "6"]}
-{"cmd": "fadein_all", "args": ["30"]}
+{"cmd": "se", "args": ["se_adv_weapon_hammer_whiff_01"]}
+{"cmd": "fadeout", "args": ["103011", "30"]}
+{"cmd": "se", "args": ["se_adv_smokeball_01"]}
+{"cmd": "effect", "args": ["0024"]}
+{"cmd": "wait", "args": ["45"]}
+{"cmd": "effect", "args": ["0013"]}
+{"cmd": "chara_full", "args": ["811", "C", "6"]}
+{"cmd": "fadein", "args": ["811", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_071"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_072"]}
 {"cmd": "face", "args": ["811", "6"]}
 {"cmd": "print", "args": ["搶劫犯", "咳、咳！！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "shake", "args": ["811"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["搶劫犯", "\n這是什麼東西！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["搶劫犯", "眼睛好痛！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["50"]}
+{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["搶劫犯", "喉嚨好難受！！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "effect_delete", "args": ["0013", "15"]}
+{"cmd": "fadeout", "args": ["811", "30"]}
+{"cmd": "chara_full", "args": ["103011", "L", "1"]}
+{"cmd": "chara_full", "args": ["811", "RC", "6"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "change", "args": ["LC", "L", "45"]}
+{"cmd": "fadein_all", "args": ["45"]}
+{"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_072"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_073"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "哼哼哼……"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "這可是摻了很多芥末粉的"]}
+{"cmd": "print", "args": ["妮諾", "這可是摻了很多辣椒粉的"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["妮諾", "特製道具是也！"]}
 {"cmd": "wait", "args": ["45"]}
@@ -1055,27 +1123,33 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_073"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_074"]}
 {"cmd": "face", "args": ["811", "6"]}
 {"cmd": "print", "args": ["搶劫犯", "可惡……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["搶劫犯", "我被包圍了嗎……！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "6"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_074"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_075"]}
 {"cmd": "face", "args": ["811", "4"]}
+{"cmd": "nod", "args": ["811"]}
 {"cmd": "print", "args": ["搶劫犯", "我、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["搶劫犯", "我明白了……"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["搶劫犯", "\n我很抱歉，"]}
+{"cmd": "print", "args": ["搶劫犯", "\n"]}
+{"cmd": "eye_open", "args": ["False"]}
+{"cmd": "print", "args": ["搶劫犯", "我很抱歉，"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["搶劫犯", "我會照你們說的去做的……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M273_Ver2", "0", "0", "1"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_075"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_076"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "print", "args": ["妮諾", "你明白自己的處境就好！"]}
 {"cmd": "wait", "args": ["45"]}
@@ -1085,11 +1159,12 @@
 {"cmd": "print", "args": ["妮諾", "\n看起來也像是有在反省的樣子……"]}
 {"cmd": "wait", "args": ["80"]}
 {"cmd": "nod", "args": ["103011"]}
+{"cmd": "se", "args": ["se_adv_bag_search_01"]}
 {"cmd": "print", "args": ["妮諾", "我找找……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_076"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_077"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "給你這個"]}
 {"cmd": "wait", "args": ["40"]}
@@ -1099,67 +1174,76 @@
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["妮諾", "疼痛就會漸漸緩和了。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_077"]}
-{"cmd": "face", "args": ["811", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_078"]}
+{"cmd": "face", "args": ["811", "5"]}
 {"cmd": "print", "args": ["搶劫犯", "謝、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["搶劫犯", "謝謝妳……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["80"]}
+{"cmd": "face", "args": ["811", "1"]}
+{"cmd": "nod", "args": ["811"]}
 {"cmd": "print", "args": ["搶劫犯", "哦，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["搶劫犯", "真的有效耶！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "effect_delete", "args": ["0014", "15"]}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "chara_full", "args": ["111", "C", "1"]}
+{"cmd": "chara_full", "args": ["111", "C", "3"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "fadein", "args": ["111", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M288"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_078"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_079"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "可笑至極。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "同胞妮諾閣下太天真了。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n無須同情，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "作惡的人不需要見到明天！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "nod", "args": ["111"]}
 {"cmd": "print", "args": ["機關人偶家臣", "喝！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["111", "30"]}
 {"cmd": "chara_full", "args": ["103011", "LC", "6"]}
-{"cmd": "chara_full", "args": ["111", "RC", "1"]}
+{"cmd": "chara_full", "args": ["111", "RC", "3"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_079"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_080"]}
 {"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "emotion", "args": ["exclamation1_R", "103011", "10", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["妮諾", "等、"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["妮諾", "等一下！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_080"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_081"]}
+{"cmd": "face", "args": ["111", "6"]}
 {"cmd": "print", "args": ["機關人偶家臣", "唔……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "為什麼要阻止我？"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶家臣", "\n這傢伙是擾亂和平的邪惡種子，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["機關人偶家臣", "\n"]}
+{"cmd": "face", "args": ["111", "3"]}
+{"cmd": "print", "args": ["機關人偶家臣", "這傢伙是擾亂和平的邪惡種子，"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["機關人偶家臣", "最好現在就將他處理掉。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_081"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_082"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "可、"]}
@@ -1172,66 +1256,70 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_082"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_083"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "多說無益……！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "5.6"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_083"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_084"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "唔……"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["妮諾", "既然如此，我不得已只能這麼做了！"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["妮諾", "\n忍術‧縫影之術！"]}
+{"cmd": "print", "args": ["妮諾", "\n"]}
+{"cmd": "bgm", "args": ["bgm_M227", "0", "0", "1"]}
+{"cmd": "print", "args": ["妮諾", "忍術‧縫影之術！"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "咻啪！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
-{"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_waterballoon_01"]}
-{"cmd": "effect", "args": ["0010"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "background", "args": ["500890"]}
-{"cmd": "chara_full", "args": ["103011", "LC", "1"]}
-{"cmd": "chara_full", "args": ["111", "RC", "1"]}
-{"cmd": "fadein_all", "args": ["30"]}
+{"cmd": "face", "args": ["111", "6"]}
+{"cmd": "focus", "args": ["111:103011"]}
+{"cmd": "se", "args": ["se_adv_throw_normal_01"]}
+{"cmd": "nod", "args": ["103011"]}
+{"cmd": "wait", "args": ["10"]}
+{"cmd": "se", "args": ["se_adv_body_touch_01"]}
+{"cmd": "effect", "args": ["0017", "0", "0", "RC"]}
+{"cmd": "wait", "args": ["5"]}
+{"cmd": "se", "args": ["se_adv_body_hand_creak_01"]}
+{"cmd": "shake", "args": ["111"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_084"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_085"]}
+{"cmd": "face", "args": ["111", "6"]}
 {"cmd": "emotion", "args": ["surprise1_L", "111", "135", "500", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["機關人偶家臣", "！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_085"]}
-{"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_086"]}
+{"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "怎麼樣！"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "這下子你連一步也動不了了吧！"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
 {"cmd": "face", "args": ["103011", "1"]}
-{"cmd": "print", "args": ["妮諾", "強力的黐膠"]}
+{"cmd": "print", "args": ["妮諾", "強力的黏膠"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "已經黏在你的腳上了！"]}
+{"cmd": "print", "args": ["妮諾", "已經固定住你的腳了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_086"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_087"]}
+{"cmd": "face", "args": ["111", "3"]}
 {"cmd": "print", "args": ["機關人偶家臣", "唔……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "就這點程度！！"]}
+{"cmd": "shake", "args": ["111"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_087"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_088"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "勸你乖乖別動。"]}
 {"cmd": "wait", "args": ["45"]}
@@ -1247,11 +1335,12 @@
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["妮諾", "冷靜冷靜吧！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "se", "args": ["se_adv_step_concrete_run_armor_come_01"]}
 {"cmd": "choice", "args": ["你們沒事吧！？", "5"]}
 {"cmd": "tag", "args": ["5"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_088"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_089"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "print", "args": ["妮諾", "喲！"]}
 {"cmd": "wait", "args": ["15"]}
@@ -1265,10 +1354,10 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_089"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_090"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "print", "args": ["妮諾", "可是……"]}
-{"cmd": "wait", "args": ["45"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["妮諾", "他"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "情緒有點激動。"]}
@@ -1277,45 +1366,48 @@
 {"cmd": "tag", "args": ["6"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_090"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_091"]}
+{"cmd": "face", "args": ["111", "3"]}
+{"cmd": "nod", "args": ["111"]}
 {"cmd": "print", "args": ["機關人偶家臣", "遵命。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶家臣", "將軍的命令是絕對的。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_091"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_092"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "呼……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3.2", "1"]}
 {"cmd": "choice", "args": ["沒有人受傷，真是太好了。", "7"]}
 {"cmd": "tag", "args": ["7"]}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "chara_full", "args": ["811", "C", "1"]}
+{"cmd": "chara_full", "args": ["811", "C", "5"]}
 {"cmd": "fadein", "args": ["811", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M34"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_092"]}
-{"cmd": "face", "args": ["811", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_093"]}
+{"cmd": "face", "args": ["811", "5"]}
 {"cmd": "print", "args": ["搶劫犯", "噢……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["搶劫犯", "\n我明明幹了壞事，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["搶劫犯", "你們還關心我呀？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["811", "30"]}
 {"cmd": "chara_full", "args": ["103011", "LC", "3"]}
-{"cmd": "chara_full", "args": ["811", "RC", "1"]}
+{"cmd": "chara_full", "args": ["811", "RC", "5"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_093"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_094"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "做壞事"]}
 {"cmd": "wait", "args": ["30"]}
@@ -1335,49 +1427,56 @@
 {"cmd": "tag", "args": ["8"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_094"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_095"]}
 {"cmd": "face", "args": ["811", "4"]}
 {"cmd": "print", "args": ["搶劫犯", "啊啊……！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["搶劫犯", "\n居然願意溫柔對待我這樣的人……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_095"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_096"]}
 {"cmd": "face", "args": ["811", "4"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["搶劫犯", "我很抱歉……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
+{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["搶劫犯", "我開始經商以後，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["搶劫犯", "\n頻頻被騙，人生被搞得一塌糊塗。"]}
+{"cmd": "wait", "args": ["50"]}
+{"cmd": "print", "args": ["搶劫犯", "\n頻頻被騙，"]}
+{"cmd": "wait", "args": ["40"]}
+{"cmd": "print", "args": ["搶劫犯", "人生被搞得一塌糊塗。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_096"]}
-{"cmd": "face", "args": ["811", "6"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_097"]}
+{"cmd": "face", "args": ["811", "5"]}
 {"cmd": "print", "args": ["搶劫犯", "像我這種人，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["搶劫犯", "你們覺得有辦法重新來過嗎……？"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["搶劫犯", "\n你說啊，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["搶劫犯", "還有辦法重新來過嗎……？"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["搶劫犯", "\n"]}
+{"cmd": "face", "args": ["811", "6"]}
+{"cmd": "print", "args": ["搶劫犯", "你說呢，"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["搶劫犯", "將軍大人。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["不管重來幾次都可以的。", "9"]}
 {"cmd": "tag", "args": ["9"]}
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_097"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_098"]}
 {"cmd": "face", "args": ["811", "2"]}
+{"cmd": "nod", "args": ["811"]}
 {"cmd": "print", "args": ["搶劫犯", "謝謝……！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["搶劫犯", "\n有你這一番話，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["搶劫犯", "我心裡輕鬆多了……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_098"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_099"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "print", "args": ["妮諾", "哦！"]}
 {"cmd": "wait", "args": ["30"]}
@@ -1387,11 +1486,11 @@
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "將軍"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "端正世風是也！"]}
+{"cmd": "print", "args": ["妮諾", "端正了世風是也！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_099"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_100"]}
 {"cmd": "face", "args": ["103011", "5"]}
 {"cmd": "emotion", "args": ["twinkle1_R", "103011", "-135", "475", "se_adv_emote_twinkle_01"]}
 {"cmd": "print", "args": ["妮諾", "多麼"]}
@@ -1404,28 +1503,28 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["811", "30"]}
-{"cmd": "chara_full", "args": ["111", "RC", "1"]}
+{"cmd": "chara_full", "args": ["111", "RC", "6"]}
 {"cmd": "fadein", "args": ["111", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_100"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_101"]}
+{"cmd": "face", "args": ["111", "6"]}
 {"cmd": "print", "args": ["機關人偶家臣", "喀噠喀噠……"]}
 {"cmd": "shake", "args": ["111"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n妮、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["機關人偶家臣", "妮諾閣下，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["機關人偶家臣", "這水滴"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["機關人偶家臣", "究竟是……？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_101"]}
-{"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_102"]}
+{"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "emotion", "args": ["notice1_L", "103011", "-83", "527", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["妮諾", "啊！"]}
 {"cmd": "wait", "args": ["25"]}
@@ -1433,39 +1532,41 @@
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["妮諾", "忍不住就流淚了是也……"]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["妮諾", "\n"]}
-{"cmd": "face", "args": ["103011", "4"]}
-{"cmd": "print", "args": ["妮諾", "將軍擁有一顆寬容的心，"]}
+{"cmd": "print", "args": ["妮諾", "\n將軍擁有一顆寬容的心，"]}
 {"cmd": "wait", "args": ["60"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["妮諾", "令我熱淚盈眶……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "eye_open", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "8"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_102"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_103"]}
+{"cmd": "face", "args": ["111", "4"]}
 {"cmd": "print", "args": ["機關人偶家臣", "流、"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶家臣", "淚……？"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["機關人偶家臣", "\n喀噠喀噠喀噠喀噠…………！！"]}
-{"cmd": "shake", "args": ["111"]}
+{"cmd": "sway", "args": ["111"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "se", "args": ["se_adv_roborima_equip_01"]}
 {"cmd": "shake", "args": ["111"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M11_Short", "0", "0", "1", "0.3"]}
 {"cmd": "focus", "args": ["111"]}
 {"cmd": "bust", "args": ["111", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_103"]}
-{"cmd": "face", "args": ["111", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_104"]}
+{"cmd": "face", "args": ["111", "4"]}
 {"cmd": "eye_open", "args": ["False"]}
-{"cmd": "emotion", "args": ["gloomy1_R", "111", "40", "475", "se_adv_emote_gloomy_01"]}
+{"cmd": "emotion", "args": ["gloomy1_R", "111", "40", "475", "*non"]}
 {"cmd": "print", "args": ["機關人偶家臣", "…………"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_104"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_105"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "print", "args": ["妮諾", "這、"]}
 {"cmd": "wait", "args": ["25"]}
@@ -1473,32 +1574,34 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout_all", "args": ["30"]}
-{"cmd": "effect", "args": ["0004", "se_adv_transition_01"]}
+{"cmd": "effect", "args": ["0032", "se_adv_transition_01", "180"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "chara_full", "args": ["1412", "C", "6"]}
 {"cmd": "fadein", "args": ["1412", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_105"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_106"]}
 {"cmd": "face", "args": ["1412", "6"]}
 {"cmd": "emotion", "args": ["notice1_L", "1412", "-80", "645", "se_adv_emote_common_01"]}
-{"cmd": "print", "args": ["？？？（機關人偶技師）", "唉，果然會這樣……！"]}
+{"cmd": "print", "args": ["？？？", "唉，果然會這樣……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2.7", "1"]}
 {"cmd": "fadeout", "args": ["1412", "30"]}
-{"cmd": "effect", "args": ["0004", "se_adv_transition_01", "180"]}
+{"cmd": "effect", "args": ["0032", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "chara_full", "args": ["103011", "LC", "6"]}
 {"cmd": "chara_full", "args": ["1412", "R", "6"]}
-{"cmd": "se", "args": ["se_adv_step_dirt_run_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_geta_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["RC", "R", "30"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M223"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_106"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_107"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "print", "args": ["妮諾", "唔，"]}
 {"cmd": "wait", "args": ["40"]}
@@ -1508,43 +1611,41 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_107"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_108"]}
 {"cmd": "face", "args": ["1412", "1"]}
 {"cmd": "print", "args": ["機關人偶技師", "是啊。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶技師", "我就是"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶技師", "把機關人偶交給{0}的技師。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["機關人偶技師", "我就是把機關人偶交給{0}的技師。"]}
+{"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n"]}
 {"cmd": "face", "args": ["1412", "4"]}
 {"cmd": "print", "args": ["機關人偶技師", "我本來還覺得這是最高傑作了呢……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_108"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_109"]}
 {"cmd": "face", "args": ["1412", "4"]}
 {"cmd": "print", "args": ["機關人偶技師", "不過，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶技師", "把人偶交出去以後，我重看了一遍設計圖，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n發現他好像不擅長理解人類的情感……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_109"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_110"]}
 {"cmd": "face", "args": ["1412", "6"]}
 {"cmd": "print", "args": ["機關人偶技師", "所以我才急急忙忙從大江戶町趕來。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["95"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n"]}
 {"cmd": "face", "args": ["1412", "4"]}
 {"cmd": "print", "args": ["機關人偶技師", "不過，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶技師", "好像晚了一步……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_110"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_111"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "print", "args": ["妮諾", "什麼……"]}
 {"cmd": "wait", "args": ["45"]}
@@ -1553,7 +1654,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_111"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_112"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["妮諾", "他的工作表現相當出色，"]}
@@ -1561,7 +1662,7 @@
 {"cmd": "print", "args": ["妮諾", "真可惜。"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
-{"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "多虧有他，"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["妮諾", "我們才能順利幫助"]}
@@ -1570,8 +1671,8 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_112"]}
-{"cmd": "face", "args": ["103011", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_113"]}
+{"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "print", "args": ["妮諾", "雖然共事的時間很短暫，"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["妮諾", "但家臣變多讓我很開心！"]}
@@ -1582,61 +1683,71 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "還很期待"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["妮諾", "他能和我一起"]}
+{"cmd": "print", "args": ["妮諾", "他能和我一起，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "eye_open", "args": ["False"]}
-{"cmd": "print", "args": ["妮諾", "為將軍做更多更多的事……"]}
+{"cmd": "print", "args": ["妮諾", "為將軍完成更多更多的霸業……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "eye_open", "args": ["true"]}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_113"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_114"]}
 {"cmd": "face", "args": ["1412", "1"]}
 {"cmd": "nod", "args": ["1412"]}
 {"cmd": "print", "args": ["機關人偶技師", "這樣啊……"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n能聽見妳這麼說，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["機關人偶技師", "對他來說也算是有回報了吧。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_114"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_115"]}
 {"cmd": "face", "args": ["1412", "4"]}
 {"cmd": "print", "args": ["機關人偶技師", "給你們添麻煩了。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n"]}
 {"cmd": "face", "args": ["1412", "6"]}
 {"cmd": "print", "args": ["機關人偶技師", "你們願意收下這個嗎？"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["機關人偶技師", "就當作是我的賠禮了。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "face", "args": ["103011", "6"]}
+{"cmd": "focus", "args": ["1412:103011"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
+{"cmd": "nod", "args": ["1412"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "3.5"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_115"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_116"]}
 {"cmd": "face", "args": ["103011", "6"]}
-{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "103011", "10", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["妮諾", "這、"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "這是──！！"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "\n《武士道　卷二》"]}
+{"cmd": "print", "args": ["妮諾", "\n"]}
+{"cmd": "bgm", "args": ["bgm_M224", "0", "0", "1"]}
+{"cmd": "print", "args": ["妮諾", "《武士道　卷二》"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "是也！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_116"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_117"]}
 {"cmd": "face", "args": ["1412", "1"]}
 {"cmd": "print", "args": ["機關人偶技師", "我聽{0}說，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n妮諾妳一直很想要這個。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n我就當作賠禮帶過來了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_117"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_118"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "emotion", "args": ["twinkle1_R", "103011", "-135", "475", "se_adv_emote_twinkle_01"]}
 {"cmd": "print", "args": ["妮諾", "哇！"]}
@@ -1655,48 +1766,49 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_118"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_119"]}
 {"cmd": "face", "args": ["1412", "2"]}
 {"cmd": "print", "args": ["機關人偶技師", "哈哈哈。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["機關人偶技師", "妳開心就好。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n"]}
 {"cmd": "face", "args": ["1412", "1"]}
 {"cmd": "print", "args": ["機關人偶技師", "那我就先回大江戶町了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_119"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_120"]}
 {"cmd": "face", "args": ["1412", "6"]}
-{"cmd": "print", "args": ["機關人偶技師", "妳的目標不是統一天下嗎？"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["機關人偶技師", "你的目標不是統一天下嗎？"]}
+{"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["機關人偶技師", "\n"]}
 {"cmd": "face", "args": ["1412", "1"]}
 {"cmd": "print", "args": ["機關人偶技師", "如果不嫌棄我的機關人偶的話，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["機關人偶技師", "以後再收他當家臣吧。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1412"]}
 {"cmd": "bust", "args": ["1412", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_120"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_121"]}
 {"cmd": "face", "args": ["1412", "1"]}
-{"cmd": "print", "args": ["機關人偶技師", "我會記取這次失敗的教訓，繼續改良，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶技師", "如果推出新型的機關人偶會再通知你們的。"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["機關人偶技師", "\n再見啦！"]}
+{"cmd": "print", "args": ["機關人偶技師", "我會記取這次的教訓繼續改良，"]}
+{"cmd": "wait", "args": ["55"]}
+{"cmd": "print", "args": ["機關人偶技師", "如果推出新型的機關人偶會再通知你們。"]}
+{"cmd": "wait", "args": ["40"]}
+{"cmd": "print", "args": ["機關人偶技師", "\n那麼再見啦！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_121"]}
-{"cmd": "face", "args": ["103011", "2"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_122"]}
+{"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "好！"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["妮諾", "後會有期忍忍是也！"]}
+{"cmd": "print", "args": ["妮諾", "後會有期是也，忍忍！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
@@ -1706,14 +1818,15 @@
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
 {"cmd": "amb", "args": ["amb_adv_town_day_01"]}
-{"cmd": "chara_full", "args": ["103011", "LC", "1"]}
+{"cmd": "chara_full", "args": ["103011", "LC", "2"]}
 {"cmd": "chara_full", "args": ["611", "RC", "1"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M216_02"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_122"]}
-{"cmd": "face", "args": ["103011", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_123"]}
+{"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "嘿，"]}
 {"cmd": "wait", "args": ["20"]}
@@ -1721,58 +1834,59 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "\n妳可以放心了是也！"]}
 {"cmd": "wait", "args": ["50"]}
+{"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "如妳所見，"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["妮諾", "將軍幫妳奪回包包了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_123"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_124"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "哎呀，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["老奶奶", "謝謝！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["老奶奶", "\n這麼一來我就能買禮物給孫子了……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_124"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_125"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "今天發生大大小小的事，老是讓你們出手幫忙。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "5"]}
 {"cmd": "print", "args": ["老奶奶", "我該怎麼報答你們才好呢……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_125"]}
-{"cmd": "face", "args": ["103011", "1"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_126"]}
+{"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "print", "args": ["妮諾", "嘻嘻嘻，"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["妮諾", "不必多謝。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
-{"cmd": "face", "args": ["103011", "2"]}
+{"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "光是這份心意，我們就很高興了是也！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_126"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_127"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "emotion", "args": ["notice1_L", "611", "-70", "490", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["老奶奶", "哎呀……"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["老奶奶", "還有一個小孩子到哪裡去了呢？"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "print", "args": ["老奶奶", "難道他受傷了嗎……？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_127"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_128"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "不、"]}
@@ -1795,48 +1909,46 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_128"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_129"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "print", "args": ["老奶奶", "這樣呀。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["30"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "他腳程快又博學多識，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["老奶奶", "明明還只是個孩子而已，真了不起。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["老奶奶", "\n他今天真的幫了大忙。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_129"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_130"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "不過，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["老奶奶", "最重要的是，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "\n姑娘妳陪我走了這一段路，我很開心喔。"]}
+{"cmd": "wait", "args": ["25"]}
+{"cmd": "print", "args": ["老奶奶", "\n小姑娘妳陪我走了這一段路，我很開心喔。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_130"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_131"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "我走路這麼慢，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "妳還配合我的步伐……"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "\n而且，"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "還能和妳聊聊天，真的很愉快。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["50"]}
+{"cmd": "print", "args": ["老奶奶", "\n而且，還能和妳聊聊天，真的很愉快。"]}
+{"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "如果妳不嫌棄的話，"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["老奶奶", "下次要不要和我孫子一起玩呀？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_131"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_132"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "pop", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "當然好呀！"]}
@@ -1851,32 +1963,35 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_132"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_133"]}
 {"cmd": "face", "args": ["611", "2"]}
 {"cmd": "print", "args": ["老奶奶", "呵呵。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "我會這樣傳達給他的。"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["老奶奶", "\n"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "print", "args": ["老奶奶", "今天"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["老奶奶", "真的很感謝你們。"]}
+{"cmd": "wait", "args": ["50"]}
+{"cmd": "nod", "args": ["611"]}
+{"cmd": "print", "args": ["老奶奶", "那麼，"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "那就"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["老奶奶", "之後見。"]}
+{"cmd": "print", "args": ["老奶奶", "再見了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_walk_go_01"]}
 {"cmd": "change", "args": ["R", "RC", "30"]}
+{"cmd": "bgm", "args": ["stop", "1.3"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "chara_full", "args": ["103011", "C", "6"]}
 {"cmd": "fadein", "args": ["103011", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M358", "0", "0", "1"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_133"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_134"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "呼……"]}
@@ -1885,7 +2000,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_134"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_135"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "print", "args": ["妮諾", "可是，"]}
 {"cmd": "wait", "args": ["30"]}
@@ -1897,7 +2012,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_135"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_136"]}
 {"cmd": "face", "args": ["103011", "4"]}
 {"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["妮諾", "機關人偶家臣"]}
@@ -1916,21 +2031,22 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_136"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_137"]}
 {"cmd": "face", "args": ["103011", "3"]}
 {"cmd": "print", "args": ["妮諾", "我也要"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "好好學習，"]}
+{"cmd": "print", "args": ["妮諾", "好好學習他的優點，"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["妮諾", "\n才能像他那樣"]}
+{"cmd": "print", "args": ["妮諾", "\n才能像那樣"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["妮諾", "迅速俐落地"]}
+{"cmd": "print", "args": ["妮諾", "咻啪啪地"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "完成工作是也。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "10.2", "1"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_137"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_138"]}
 {"cmd": "face", "args": ["103011", "6"]}
 {"cmd": "print", "args": ["妮諾", "不過，"]}
 {"cmd": "wait", "args": ["35"]}
@@ -1940,9 +2056,10 @@
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["妮諾", "也是很重要的。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M114_Ver2"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_138"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_139"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "追求答謝"]}
 {"cmd": "wait", "args": ["45"]}
@@ -1958,18 +2075,18 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_139"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_140"]}
 {"cmd": "face", "args": ["103011", "1"]}
-{"cmd": "print", "args": ["妮諾", "不光是"]}
+{"cmd": "print", "args": ["妮諾", "我覺得，"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["妮諾", "解決事件"]}
+{"cmd": "print", "args": ["妮諾", "不光是"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["妮諾", "而已，還要解救人心……"]}
+{"cmd": "print", "args": ["妮諾", "解決事件，"]}
 {"cmd": "wait", "args": ["65"]}
-{"cmd": "print", "args": ["妮諾", "\n"]}
+{"cmd": "print", "args": ["妮諾", "\n還要解救人心……"]}
 {"cmd": "wait", "args": ["105"]}
 {"cmd": "face", "args": ["103011", "2"]}
-{"cmd": "print", "args": ["妮諾", "我想成為"]}
+{"cmd": "print", "args": ["妮諾", "希望能夠成為"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["妮諾", "那樣溫柔的家臣！"]}
 {"cmd": "touch", "args": []}
@@ -1977,7 +2094,7 @@
 {"cmd": "tag", "args": ["10"]}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_140"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_141"]}
 {"cmd": "face", "args": ["103011", "2"]}
 {"cmd": "nod", "args": ["103011"]}
 {"cmd": "print", "args": ["妮諾", "是的！"]}
@@ -1994,19 +2111,19 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_141"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_142"]}
 {"cmd": "face", "args": ["103011", "4"]}
-{"cmd": "print", "args": ["妮諾", "不過"]}
+{"cmd": "print", "args": ["妮諾", "不過，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["妮諾", "我也有所收穫，想打造所有人笑口常開的太平盛世，"]}
 {"cmd": "wait", "args": ["105"]}
 {"cmd": "print", "args": ["妮諾", "\n少了溫柔體貼的家臣"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["妮諾", "是很困難的。"]}
+{"cmd": "print", "args": ["妮諾", "是很困難的……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_142"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_143"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "珍惜"]}
 {"cmd": "wait", "args": ["30"]}
@@ -2025,11 +2142,11 @@
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["妮諾", "思考如何"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["妮諾", "讓人們感到快樂。"]}
+{"cmd": "print", "args": ["妮諾", "讓民眾感到快樂！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_143"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_144"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "print", "args": ["妮諾", "然後，"]}
 {"cmd": "wait", "args": ["30"]}
@@ -2045,7 +2162,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["103011"]}
 {"cmd": "bust", "args": ["103011", "0"]}
-{"cmd": "vo", "args": ["vo_adv_1030009_144"]}
+{"cmd": "vo", "args": ["vo_adv_1030009_145"]}
 {"cmd": "face", "args": ["103011", "1"]}
 {"cmd": "emotion", "args": ["twinkle1_R", "103011", "-135", "475", "se_adv_emote_twinkle_01"]}
 {"cmd": "print", "args": ["妮諾", "我們要互相"]}
@@ -2056,9 +2173,9 @@
 {"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["妮諾", "\n"]}
 {"cmd": "face", "args": ["103011", "2"]}
-{"cmd": "print", "args": ["妮諾", "將軍"]}
+{"cmd": "print", "args": ["妮諾", "讓將軍"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["妮諾", "要和優秀的家臣們"]}
+{"cmd": "print", "args": ["妮諾", "能和優秀的家臣們"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["妮諾", "攜手統一天下是也！！"]}
 {"cmd": "touch", "args": []}
@@ -2074,6 +2191,7 @@
 {"cmd": "print", "args": ["旁白", "\n但她也收穫了家臣的重要特質。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "1"]}
 {"cmd": "amb_stop", "args": ["1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "end", "args": []}
