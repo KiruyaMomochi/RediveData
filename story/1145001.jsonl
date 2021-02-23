@@ -1,7 +1,7 @@
 {"cmd": "title", "args": ["咲戀（聖誕節） 第1話"]}
 {"cmd": "outline", "args": ["咲戀和{0}為了入手聖誕節需要的烤雞食材，和獵人一同上了山。兩人因為獵人的失誤而遭到魔物襲擊，將其打倒後發現牠其實是超高級的雞，收穫了意外之喜。"]}
 {"cmd": "background", "args": ["500112"]}
-{"cmd": "amb", "args": ["amb_adv_room_noise_01"]}
+{"cmd": "se", "args": ["amb_adv_room_noise_night_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
 {"cmd": "situation", "args": ["親愛的聖誕節大作戰"]}
 {"cmd": "window_visible", "args": ["true"]}
@@ -17,6 +17,7 @@
 {"cmd": "chara_full", "args": ["102811", "C", "4"]}
 {"cmd": "fadein", "args": ["102811", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M358", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_000"]}
@@ -120,6 +121,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_007"]}
 {"cmd": "face", "args": ["211", "1"]}
 {"cmd": "nod", "args": ["211"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女子", "沒有喔，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["女子", "我只是起來上廁所。"]}
@@ -152,6 +154,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_010"]}
 {"cmd": "face", "args": ["102811", "2"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "……嗯，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "沒事喔。"]}
@@ -178,6 +181,7 @@
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["女子", "好～好慶祝聖誕節呢。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_step_wood_walk_go_01"]}
 {"cmd": "change", "args": ["R", "RC", "30"]}
@@ -185,11 +189,13 @@
 {"cmd": "chara_full", "args": ["102811", "C", "4"]}
 {"cmd": "fadein", "args": ["102811", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M114_Ver2", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_012"]}
 {"cmd": "face", "args": ["102811", "4"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
 {"cmd": "print", "args": ["咲戀", "……唉。"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["咲戀", "竟然被小孩子擔心了，真丟臉呢。"]}
@@ -210,17 +216,19 @@
 {"cmd": "face", "args": ["102811", "2"]}
 {"cmd": "print", "args": ["咲戀", "讓你們知道你們咲戀媽媽是很厲害的！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["102811", "30"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_room_noise_night_01", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "background", "args": ["500330"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "black_in", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["102811", "C", "6"]}
 {"cmd": "fadein", "args": ["102811", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M376", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_014"]}
@@ -251,6 +259,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_016"]}
 {"cmd": "face", "args": ["102811", "1"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "也就是說，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "自己能籌備的東西就不要花錢買！"]}
@@ -323,8 +332,10 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "給他們一個驚喜呢。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3", "1"]}
 {"cmd": "choice", "args": ["那今天要做什麼？", "2"]}
 {"cmd": "tag", "args": ["2"]}
+{"cmd": "bgm", "args": ["bgm_M180_Ver2", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_022"]}
@@ -360,6 +371,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_025"]}
 {"cmd": "face", "args": ["102811", "1"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "儘管如此，我還是希望能讓大家都吃到。"]}
 {"cmd": "wait", "args": ["70"]}
 {"cmd": "print", "args": ["咲戀", "\n"]}
@@ -402,15 +414,17 @@
 {"cmd": "wait", "args": ["80"]}
 {"cmd": "print", "args": ["咲戀", "\n他們就很親切地為我介紹了一個獵人作為嚮導──"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2.5"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["102811", "30"]}
 {"cmd": "chara_full", "args": ["911", "R", "1"]}
 {"cmd": "chara_full", "args": ["102811", "LC", "6"]}
-{"cmd": "se", "args": ["se_adv_step_dirt_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_walk_armor_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["RC", "R", "45"]}
 {"cmd": "fadein_all", "args": ["45"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M97_Ver2", "0", "0", "1"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_029"]}
@@ -464,6 +478,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_033"]}
 {"cmd": "face", "args": ["102811", "1"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "好，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "我會銘記在心的。"]}
@@ -495,6 +510,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["獵人", "我就看看妳那份餘裕能維持多久。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2.5", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bright_change", "args": ["1", "100"]}
 {"cmd": "change_window", "args": ["1"]}
@@ -502,25 +518,28 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "background", "args": ["500213"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["102811", "C", "1"]}
 {"cmd": "chara_full", "args": ["911", "L", "4"]}
 {"cmd": "se", "args": ["se_adv_step_dirt_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_walk_armor_come_01"]}
 {"cmd": "change", "args": ["RC", "C", "45"]}
 {"cmd": "fadein", "args": ["102811", "45"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "fadein", "args": ["911", "45"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M12", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_036"]}
 {"cmd": "face", "args": ["911", "4"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "呼、"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "nod", "args": ["911"]}
@@ -624,6 +643,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_042"]}
 {"cmd": "face", "args": ["911", "1"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "哦，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["獵人", "快看那裡。"]}
@@ -663,6 +683,8 @@
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_044"]}
 {"cmd": "face", "args": ["102811", "6"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_02"]}
 {"cmd": "print", "args": ["咲戀", "這個是……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "雖然長得很像，但這是毒蘑菇呢。"]}
@@ -680,6 +702,7 @@
 {"cmd": "print", "args": ["獵人", "這、"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "這樣啊……"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["獵人", "妳懂得不少嘛。"]}
@@ -690,12 +713,14 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["獵人", "你這傢伙從剛剛開始就在鬼鬼祟祟的做什麼？"]}
 {"cmd": "touch", "args": []}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_armor_01"]}
 {"cmd": "choice", "args": ["這是好吃的蘑菇吧？", "4"]}
 {"cmd": "tag", "args": ["4"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_046"]}
 {"cmd": "face", "args": ["102811", "1"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
 {"cmd": "print", "args": ["咲戀", "我看看……"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "face", "args": ["102811", "2"]}
@@ -734,6 +759,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["獵人", "真掃興啊……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bright_change", "args": ["1", "100"]}
 {"cmd": "change_window", "args": ["1"]}
@@ -745,6 +771,7 @@
 {"cmd": "change_window", "args": ["2"]}
 {"cmd": "vo_effect", "args": ["3"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M288", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_048"]}
@@ -770,10 +797,11 @@
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["獵人", "我要一箭解決牠，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["獵人", "\n在這兩個傢伙面前展現我身為獵人的威嚴。"]}
+{"cmd": "print", "args": ["獵人", "\n在那兩個傢伙面前展現我身為獵人的威嚴。"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["獵人", "\n"]}
 {"cmd": "face", "args": ["911", "3"]}
+{"cmd": "se", "args": ["se_adv_weapon_arrow_loading_short_01"]}
 {"cmd": "print", "args": ["獵人", "慎重地瞄準目標……"]}
 {"cmd": "wait", "args": ["90"]}
 {"cmd": "print", "args": ["獵人", "吃我一箭！　"]}
@@ -782,13 +810,16 @@
 {"cmd": "bright_change", "args": ["1", "100"]}
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "vo_effect", "args": ["0"]}
-{"cmd": "se", "args": ["se_adv_netgun_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_arrow_shot_small_01"]}
 {"cmd": "effect", "args": ["0009"]}
+{"cmd": "se", "args": ["se_adv_weapon_arrow_fly_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "effect_delete", "args": ["0009"]}
-{"cmd": "se", "args": ["se_adv_bird_flap_01"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "wait", "args": ["10"]}
+{"cmd": "se", "args": ["se_adv_weapon_arrow_hit_wood_01"]}
+{"cmd": "wait", "args": ["5"]}
 {"cmd": "effect", "args": ["0038", "se_adv_transition_01"]}
+{"cmd": "se", "args": ["se_adv_bird_flap_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "chara_full", "args": ["911", "LC", "3"]}
 {"cmd": "chara_full", "args": ["102811", "RC", "6"]}
@@ -799,6 +830,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_050"]}
 {"cmd": "face", "args": ["911", "3"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_armor_01"]}
 {"cmd": "print", "args": ["獵人", "可惡，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["獵人", "射偏了！"]}
@@ -816,6 +848,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["我聽見某種聲音了。", "6"]}
 {"cmd": "tag", "args": ["6"]}
+{"cmd": "se", "args": ["se_adv_creature_flap_01"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_051"]}
@@ -830,6 +863,7 @@
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "該不會是……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "effect", "args": ["0038", "se_adv_transition_01", "180"]}
@@ -838,8 +872,9 @@
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "change_window", "args": ["3"]}
 {"cmd": "text_size", "args": ["50"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_01"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M03", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -916,6 +951,8 @@
 {"cmd": "print", "args": ["獵人", "喂、"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_weapon_axe_set_01"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "喂混蛋魔物！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["獵人", "你的對手是本大爺！"]}
@@ -932,6 +969,7 @@
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_056"]}
 {"cmd": "face", "args": ["102811", "4"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
 {"cmd": "print", "args": ["咲戀", "哎呀哎呀，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "這應該逃不太掉呢。"]}
@@ -957,6 +995,8 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_058"]}
 {"cmd": "face", "args": ["102811", "2"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_sword_set_01"]}
 {"cmd": "print", "args": ["咲戀", "沒事啦，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["咲戀", "我們早就習慣戰鬥了。"]}
@@ -967,6 +1007,7 @@
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "{0}，把力量借給我！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "choice", "args": ["盡全力上囉！", "7"]}
 {"cmd": "tag", "args": ["7"]}
 {"cmd": "window_visible", "args": ["false"]}
@@ -975,6 +1016,7 @@
 {"cmd": "fadein", "args": ["102811", "30"]}
 {"cmd": "effect", "args": ["0076", "se_adv_magic_cmn_medium_02"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M57", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_059"]}
@@ -991,6 +1033,7 @@
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect_delete", "args": ["0076", "10"]}
 {"cmd": "effect", "args": ["0009"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_move_01"]}
 {"cmd": "se", "args": ["se_adv_move_fast_02"]}
 {"cmd": "scale", "args": ["102811", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["102811", "10"]}
@@ -1001,7 +1044,7 @@
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "text_size", "args": ["50"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_01"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
@@ -1013,15 +1056,16 @@
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "text_size", "args": ["23"]}
 {"cmd": "fadeout", "args": ["1611", "30"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "black_in", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["1611", "C", "1"]}
 {"cmd": "fadein", "args": ["1611", "30"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_04"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_02"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "4", "1"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -1039,6 +1083,7 @@
 {"cmd": "chara_full", "args": ["911", "LC", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M140_NoBell", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_060"]}
@@ -1055,6 +1100,7 @@
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "有沒有受傷？"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "5.5"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_061"]}
@@ -1062,6 +1108,7 @@
 {"cmd": "print", "args": ["獵人", "我、"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "我很抱歉。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["102811"]}
@@ -1079,6 +1126,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "把頭抬起來啦！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M353_02", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145001_063"]}
@@ -1114,6 +1162,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_065"]}
 {"cmd": "face", "args": ["102811", "1"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "……不，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "你沒有錯。"]}
@@ -1122,7 +1171,7 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["咲戀", "取決於個人看法不同，"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["咲戀", "\n可能會被當成是有錢人在找事情消遣。"]}
+{"cmd": "print", "args": ["咲戀", "\n本來就有可能被當成是有錢人在找事消遣。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["102811"]}
 {"cmd": "bust", "args": ["102811", "0"]}
@@ -1250,6 +1299,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_075"]}
 {"cmd": "face", "args": ["102811", "1"]}
 {"cmd": "nod", "args": ["102811"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "可以喔。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "face", "args": ["102811", "6"]}
@@ -1260,7 +1310,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "獵到的野生食材呢？"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["咲戀", "\n除了烤雞以外，我想讓料理的變化豐富一點呢。"]}
+{"cmd": "print", "args": ["咲戀", "\n除了烤雞以外，我想讓料理的變化更豐富一點。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
@@ -1294,6 +1344,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145001_078"]}
 {"cmd": "face", "args": ["911", "2"]}
 {"cmd": "nod", "args": ["911"]}
+{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
 {"cmd": "print", "args": ["獵人", "……哈哈，"]}
 {"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["獵人", "在結束一場大戰後"]}
@@ -1329,6 +1380,7 @@
 {"cmd": "print", "args": ["旁白", "\n如字面上所述，以一石換取了二鳥。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
+{"cmd": "bgm", "args": ["stop", "1", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "end", "args": []}

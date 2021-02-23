@@ -1,7 +1,7 @@
 {"cmd": "title", "args": ["咲戀（聖誕節） 第2話"]}
 {"cmd": "outline", "args": ["為了親手製作蛋糕，咲戀來到了食品店，然而所需的食材全都賣完了。就在這時，和咲戀交情匪淺的商業夥伴們陸續出現提供食材。活用這些有限的食材，咲戀做出了賣相漂亮的蛋糕。"]}
 {"cmd": "background", "args": ["500036"]}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "se", "args": ["amb_adv_town_day_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
 {"cmd": "situation", "args": ["積絆而成的蛋糕"]}
 {"cmd": "window_visible", "args": ["true"]}
@@ -17,6 +17,7 @@
 {"cmd": "chara_full", "args": ["114511", "C", "1"]}
 {"cmd": "fadein", "args": ["114511", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M282_Outside", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["114511"]}
 {"cmd": "bust", "args": ["114511", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_000"]}
@@ -78,6 +79,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_005"]}
 {"cmd": "face", "args": ["114511", "1"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "所以呢，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "我決定備齊食材自己動手做。"]}
@@ -119,6 +121,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_008"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["咲戀", "好啦，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "先去買食材吧。"]}
@@ -131,24 +134,26 @@
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["咲戀", "\n就麻煩你幫忙拿東西啦。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2.5", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["114511", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_town_day_01", "1"]}
 {"cmd": "background", "args": ["500610"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_room_noise_01"]}
+{"cmd": "se", "args": ["amb_adv_room_noise_01"]}
 {"cmd": "se", "args": ["se_adv_door_shop_open_01"]}
 {"cmd": "chara_full", "args": ["1411", "RC", "1"]}
 {"cmd": "chara_full", "args": ["114511", "L", "1"]}
-{"cmd": "se", "args": ["se_adv_step_wood_walk_go_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "fadein_all", "args": ["45"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M427", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["1411"]}
 {"cmd": "bust", "args": ["1411", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_009"]}
@@ -167,6 +172,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_010"]}
 {"cmd": "face", "args": ["114511", "1"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["咲戀", "很遺憾，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "我今天只是個普通的客人喔。"]}
@@ -203,6 +209,7 @@
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["咲戀", "你覺得我不會做蛋糕？"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "9"]}
 {"cmd": "focus", "args": ["1411"]}
 {"cmd": "bust", "args": ["1411", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_013"]}
@@ -215,6 +222,7 @@
 {"cmd": "face", "args": ["1411", "4"]}
 {"cmd": "print", "args": ["店長", "其實，做蛋糕用的食材都已經缺貨了。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M180_Ver2", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["114511"]}
 {"cmd": "bust", "args": ["114511", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_014"]}
@@ -235,6 +243,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_015"]}
 {"cmd": "face", "args": ["1411", "6"]}
 {"cmd": "nod", "args": ["1411"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["店長", "啊啊，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["店長", "當然，我們為了迎合聖誕節的需求，"]}
@@ -306,6 +315,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_022"]}
 {"cmd": "face", "args": ["114511", "6"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "再來，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "我會試著聯絡其他同行。"]}
@@ -325,14 +335,19 @@
 {"cmd": "face", "args": ["1411", "2"]}
 {"cmd": "print", "args": ["店長", "好，我知道了！"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["店長", "我也常受到妳的關照。"]}
+{"cmd": "print", "args": ["店長", "我也常"]}
+{"cmd": "wait", "args": ["10"]}
+{"cmd": "print", "args": ["店長", "\n受到妳的關照。"]}
+{"cmd": "wait", "args": ["28"]}
+{"cmd": "print", "args": ["店長", "我會幫妳向其他店家打聽看看！"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["店長", "\n我會幫妳向其他店家打聽看看！"]}
-{"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["店長", "\n總之先把水果拿去吧，"]}
+{"cmd": "print", "args": ["店長", "\n"]}
+{"cmd": "bgm", "args": ["stop", "6", "1"]}
+{"cmd": "print", "args": ["店長", "總之先把水果拿去吧，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["店長", "有了這個的話蛋糕也會好看很多吧。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M173", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["114511"]}
 {"cmd": "bust", "args": ["114511", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_024"]}
@@ -347,7 +362,7 @@
 {"cmd": "se", "args": ["se_adv_door_shop_open_01"]}
 {"cmd": "chara_full", "args": ["2511", "L", "1"]}
 {"cmd": "chara_full", "args": ["114511", "RC", "1"]}
-{"cmd": "se", "args": ["se_adv_step_wood_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "fadein_all", "args": ["45"]}
@@ -377,6 +392,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_026"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["咲戀", "你來的正好！"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "face", "args": ["114511", "1"]}
@@ -431,6 +447,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_029"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "沒關係，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["咲戀", "這樣就夠了！"]}
@@ -444,7 +461,7 @@
 {"cmd": "fadeout", "args": ["2511", "30"]}
 {"cmd": "se", "args": ["se_adv_door_shop_open_01"]}
 {"cmd": "chara_full", "args": ["311", "L", "1"]}
-{"cmd": "se", "args": ["se_adv_step_wood_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "fadein", "args": ["311", "45"]}
@@ -482,6 +499,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_032"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "就是啊。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "那個，"]}
@@ -536,7 +554,7 @@
 {"cmd": "fadeout", "args": ["311", "30"]}
 {"cmd": "se", "args": ["se_adv_door_shop_open_01"]}
 {"cmd": "chara_full", "args": ["511", "L", "2"]}
-{"cmd": "se", "args": ["se_adv_step_wood_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["LC", "L", "45"]}
 {"cmd": "fadein", "args": ["511", "45"]}
@@ -556,6 +574,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_037"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "你來的正好！"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["咲戀", "你那裡還有"]}
@@ -693,19 +712,21 @@
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["咲戀", "\n這份恩情，我會在生意場上償還！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2.5"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_room_noise_01", "1"]}
 {"cmd": "background", "args": ["500050"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_restaurant_01"]}
+{"cmd": "se", "args": ["amb_adv_restaurant_01"]}
 {"cmd": "chara_full", "args": ["114511", "C", "2"]}
 {"cmd": "fadein", "args": ["114511", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M282", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["114511"]}
 {"cmd": "bust", "args": ["114511", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_046"]}
@@ -735,6 +756,8 @@
 {"cmd": "bust", "args": ["114511", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_048"]}
 {"cmd": "face", "args": ["114511", "3"]}
+{"cmd": "se", "args": ["se_adv_cloth_put_on_01"]}
+{"cmd": "se", "args": ["se_adv_pottery_put_01"]}
 {"cmd": "print", "args": ["咲戀", "真是的，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["咲戀", "你跑哪去了啦……"]}
@@ -780,6 +803,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_051"]}
 {"cmd": "face", "args": ["114511", "1"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "對啊。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "face", "args": ["114511", "6"]}
@@ -822,6 +846,7 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_054"]}
 {"cmd": "face", "args": ["114511", "6"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["咲戀", "將現況整理一下，"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["咲戀", "現在我手邊有"]}
@@ -895,23 +920,26 @@
 {"cmd": "vo", "args": ["vo_adv_1145002_060"]}
 {"cmd": "face", "args": ["114511", "2"]}
 {"cmd": "nod", "args": ["114511"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
 {"cmd": "print", "args": ["咲戀", "嗯……"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["咲戀", "或許可行呢！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["咲戀", "\n快點來開始做吧！　"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["114511", "30"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_restaurant_01", "1"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "bg_color", "args": ["255", "255", "255"]}
 {"cmd": "still", "args": ["114500201"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "effect", "args": ["0022", "se_adv_happy_particle_01"]}
 {"cmd": "white_in", "args": []}
-{"cmd": "amb", "args": ["amb_adv_room_noise_01"]}
+{"cmd": "se", "args": ["amb_adv_room_noise_01"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M427_08", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["114511"]}
 {"cmd": "bust", "args": ["114511", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1145002_061"]}
@@ -1018,7 +1046,8 @@
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_room_noise_01", "1"]}
+{"cmd": "bgm", "args": ["stop", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "effect_delete", "args": ["0022"]}
 {"cmd": "still", "args": ["end"]}
