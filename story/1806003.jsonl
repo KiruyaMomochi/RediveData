@@ -1,7 +1,7 @@
 {"cmd": "title", "args": ["凱留（公主） 第3話"]}
 {"cmd": "outline", "args": ["為了討伐魔物而到當地村莊造訪的凱留。原本懷疑是陷阱，但是在感受到村民的溫情後，轉而一心想保護村莊。成功擊敗了出現在村莊的巨大魔物，凱留露出了開朗的表情。"]}
 {"cmd": "background", "args": ["500010"]}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "se", "args": ["amb_adv_town_day_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
 {"cmd": "situation", "args": ["坦率的心與報恩"]}
 {"cmd": "window_visible", "args": ["true"]}
@@ -17,11 +17,13 @@
 {"cmd": "chara_full", "args": ["106012", "C", "4"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M51", "0", "0", "1"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_000"]}
 {"cmd": "face", "args": ["106012", "4"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "唉……"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["凱留", "為什麼是我……"]}
@@ -76,19 +78,21 @@
 {"cmd": "print", "args": ["凱留", "就先走了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "2.5", "1"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_walk_go_01"]}
 {"cmd": "change", "args": ["RC", "C", "30"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_town_day_01", "1"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "se", "args": ["amb_adv_town_day_01"]}
 {"cmd": "chara_full", "args": ["106012", "C", "4"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M129_Ver2_NoB"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_003"]}
@@ -137,6 +141,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_006"]}
 {"cmd": "face", "args": ["106012", "4"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "唉……"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["凱留", "可以的話真不想把你也一起捲進來……"]}
@@ -182,6 +187,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_009"]}
 {"cmd": "face", "args": ["106012", "4"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "去跟貪吃佩可談的話，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["凱留", "\n對她在王宮裡的立場也不好，"]}
@@ -196,7 +202,7 @@
 {"cmd": "face", "args": ["106012", "6"]}
 {"cmd": "print", "args": ["凱留", "不是，"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["凱留", "這是類似社會服務？"]}
+{"cmd": "print", "args": ["凱留", "這是類似假釋犯的社會服務？"]}
 {"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["凱留", "的事情。"]}
 {"cmd": "wait", "args": ["40"]}
@@ -208,11 +214,13 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "face", "args": ["106012", "6"]}
 {"cmd": "pop", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_rabbit_jump_01"]}
 {"cmd": "print", "args": ["凱留", "欸，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "不要自己擅自行動啊！"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["凱留", "\n你又不知道是要去哪裡吧！"]}
+{"cmd": "se_pause", "args": ["se_adv_rabbit_jump_01"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_run_go_01"]}
@@ -231,6 +239,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_011"]}
 {"cmd": "face", "args": ["106012", "3"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_step_concrete_move_01"]}
 {"cmd": "print", "args": ["凱留", "我說啊，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["凱留", "這次可是由那群討厭我的人所指派的差事喔？"]}
@@ -270,18 +279,20 @@
 {"cmd": "print", "args": ["凱留", "我們就先去遇襲的村莊確認狀況吧。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "2.5"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_town_day_01", "1"]}
 {"cmd": "background", "args": ["500333"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["106012", "C", "6"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M94_Ver2", "0", "0", "1"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_015"]}
@@ -296,6 +307,7 @@
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "chara_full", "args": ["1511", "RC", "6"]}
 {"cmd": "chara_full", "args": ["106012", "LC", "4"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_move_01"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["1511"]}
@@ -320,6 +332,7 @@
 {"cmd": "print", "args": ["凱留", "啊，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "不是，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "face", "args": ["106012", "4"]}
@@ -360,7 +373,7 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "chara_full", "args": ["611", "R", "6"]}
 {"cmd": "chara_full", "args": ["1511", "LC", "6"]}
-{"cmd": "se", "args": ["se_adv_step_concrete_walk_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_walk_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["RC", "R", "45"]}
 {"cmd": "fadein_all", "args": ["45"]}
@@ -468,6 +481,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_029"]}
 {"cmd": "face", "args": ["106012", "4"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "可是……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -476,6 +490,7 @@
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "face", "args": ["106012", "6"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "4", "1"]}
 {"cmd": "focus", "args": ["411"]}
 {"cmd": "bust", "args": ["411", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_030"]}
@@ -494,6 +509,7 @@
 {"cmd": "text_size", "args": ["50"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M03", "0", "0", "0", "0"]}
 {"cmd": "focus", "args": ["1614"]}
 {"cmd": "bust", "args": ["1614", "0"]}
 {"cmd": "face", "args": ["1614", "1"]}
@@ -524,6 +540,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_032"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "nod", "args": ["611"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_move_01"]}
 {"cmd": "print", "args": ["女性２", "真是的，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["女性２", "好不容易才開始稍微收拾的。"]}
@@ -550,6 +567,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_033"]}
 {"cmd": "face", "args": ["106011", "3"]}
 {"cmd": "nod", "args": ["106011"]}
+{"cmd": "se", "args": ["se_adv_weapon_punch_set_01"]}
 {"cmd": "print", "args": ["凱留", "沒問題的，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "這裡就交給我！"]}
@@ -568,6 +586,7 @@
 {"cmd": "fadein", "args": ["1614", "30"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_04"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["stop", "3.7"]}
 {"cmd": "focus", "args": ["1614"]}
 {"cmd": "bust", "args": ["1614", "0"]}
 {"cmd": "face", "args": ["1614", "1"]}
@@ -587,11 +606,13 @@
 {"cmd": "chara_full", "args": ["106011", "LC", "3"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M140_NoBell", "0", "0", "1", "1"]}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_034"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "nod", "args": ["611"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女性２", "嚇了我一跳……"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "face", "args": ["611", "1"]}
@@ -625,6 +646,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_037"]}
 {"cmd": "face", "args": ["106011", "1"]}
 {"cmd": "nod", "args": ["106011"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "那麼，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "我去去就回。"]}
@@ -645,23 +667,26 @@
 {"cmd": "print", "args": ["女性２", "小姑娘！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "3", "1"]}
 {"cmd": "fadeout", "args": ["611", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "background", "args": ["500170"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_forest_01"]}
+{"cmd": "se", "args": ["amb_adv_forest_01"]}
 {"cmd": "chara_full", "args": ["106012", "C", "4", "1"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M392_Ver2"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_039"]}
 {"cmd": "face", "args": ["106012", "4"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
 {"cmd": "print", "args": ["凱留", "唉～"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["106012"]}
@@ -692,6 +717,7 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "effect", "args": ["0038", "se_adv_transition_01", "180"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "chara_full", "args": ["1611", "C", "1"]}
@@ -708,6 +734,7 @@
 {"cmd": "se", "args": ["se_adv_creature_cmn_05"]}
 {"cmd": "focus", "args": ["1611:1612:1613"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M433", "0", "0", "1"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
 {"cmd": "effect", "args": ["9"]}
@@ -752,7 +779,7 @@
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_044"]}
 {"cmd": "face", "args": ["106012", "3"]}
-{"cmd": "print", "args": ["凱留", "我可是一個都不會放過的，納命來吧！"]}
+{"cmd": "print", "args": ["凱留", "我可是一隻都不會放過的，納命來吧！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "change_window", "args": ["3"]}
@@ -763,6 +790,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_045"]}
 {"cmd": "face", "args": ["106012", "3"]}
 {"cmd": "effect", "args": ["9"]}
+{"cmd": "se", "args": ["se_adv_magic_cmn_medium_01"]}
 {"cmd": "print", "args": ["凱留", "喝啊啊啊啊！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -770,7 +798,10 @@
 {"cmd": "text_size", "args": ["23"]}
 {"cmd": "effect_delete", "args": ["0076", "15"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
+{"cmd": "se", "args": ["se_adv_magic_dark_medium_01"]}
 {"cmd": "se", "args": ["se_adv_kyaru_magic_02"]}
+{"cmd": "se_pause", "args": ["se_adv_kyaru_magic_02", "1.2"]}
+{"cmd": "se", "args": ["se_adv_magic_hit_01"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "black_in", "args": []}
@@ -778,6 +809,7 @@
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_04"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["stop", "4", "1"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -794,6 +826,7 @@
 {"cmd": "chara_full", "args": ["106012", "C", "1"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M358"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_046"]}
@@ -814,6 +847,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_047"]}
 {"cmd": "face", "args": ["106012", "1"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
 {"cmd": "print", "args": ["凱留", "好了，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "回去村子裡報告吧。"]}
@@ -823,21 +857,23 @@
 {"cmd": "print", "args": ["凱留", "清得這麼徹底，應該不會被抱怨了吧。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "se", "args": ["se_adv_step_leaves_walk_go_01"]}
 {"cmd": "change", "args": ["LC", "C", "30"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_forest_01", "1"]}
 {"cmd": "background", "args": ["500333"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
 {"cmd": "chara_full", "args": ["106012", "LC", "1"]}
 {"cmd": "chara_full", "args": ["611", "RC", "4"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M20_Short", "0", "0", "1", "1"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_048"]}
@@ -849,6 +885,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_049"]}
 {"cmd": "face", "args": ["611", "6"]}
 {"cmd": "nod", "args": ["611"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_move_01"]}
 {"cmd": "print", "args": ["女性２", "小姑娘！"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["女性２", "妳沒事嗎？"]}
@@ -914,6 +951,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "face", "args": ["411", "2"]}
 {"cmd": "nod", "args": ["411"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女性3", "謝謝妳！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1511"]}
@@ -963,6 +1001,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_059"]}
 {"cmd": "face", "args": ["611", "1"]}
 {"cmd": "nod", "args": ["611"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女性２", "這樣啊，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["女性２", "那不就放心了嗎。"]}
@@ -1000,6 +1039,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_062"]}
 {"cmd": "face", "args": ["411", "1"]}
 {"cmd": "nod", "args": ["411"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女性3", "是呢！"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "face", "args": ["411", "2"]}
@@ -1027,6 +1067,7 @@
 {"cmd": "print", "args": ["凱留", "不會……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "3", "1"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
@@ -1036,6 +1077,7 @@
 {"cmd": "change_window", "args": ["2"]}
 {"cmd": "vo_effect", "args": ["3"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M67_06", "0", "0", "0", "1"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_065"]}
@@ -1141,11 +1183,12 @@
 {"cmd": "change_window", "args": ["3"]}
 {"cmd": "text_size", "args": ["50"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "focus", "args": ["1411"]}
 {"cmd": "bust", "args": ["1411", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_074"]}
 {"cmd": "face", "args": ["1411", "3"]}
-{"cmd": "print", "args": ["男性１", "糟糕了啊！！"]}
+{"cmd": "print", "args": ["男性", "糟糕了啊！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "change_window", "args": ["1"]}
@@ -1166,21 +1209,23 @@
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "chara_full", "args": ["1411", "R", "4"]}
 {"cmd": "chara_full", "args": ["106012", "LC", "6"]}
-{"cmd": "se", "args": ["se_adv_step_concrete_run_come_01"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["RC", "R", "30"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M42_02", "0", "0", "1", "0"]}
 {"cmd": "focus", "args": ["1411"]}
 {"cmd": "bust", "args": ["1411", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_076"]}
 {"cmd": "face", "args": ["1411", "4"]}
-{"cmd": "print", "args": ["男性１", "魔、"]}
+{"cmd": "print", "args": ["男性", "魔、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "nod", "args": ["1411"]}
-{"cmd": "print", "args": ["男性１", "魔物，"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_give_01"]}
+{"cmd": "print", "args": ["男性", "魔物，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["男性１", "魔物出現了！！"]}
+{"cmd": "print", "args": ["男性", "魔物出現了！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
@@ -1195,14 +1240,14 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_078"]}
 {"cmd": "face", "args": ["1411", "6"]}
 {"cmd": "emotion", "args": ["question1_R", "1411", "120", "555", "se_adv_emote_question_01"]}
-{"cmd": "print", "args": ["男性１", "沒有打倒？"]}
+{"cmd": "print", "args": ["男性", "沒有打倒？"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "face", "args": ["1411", "4"]}
-{"cmd": "print", "args": ["男性１", "不、"]}
+{"cmd": "print", "args": ["男性", "不、"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["男性１", "不知道妳說的是什麼，"]}
+{"cmd": "print", "args": ["男性", "不知道妳說的是什麼，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["男性１", "\n但不是那個！"]}
+{"cmd": "print", "args": ["男性", "\n但不是那個！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
@@ -1224,17 +1269,18 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_080"]}
 {"cmd": "face", "args": ["1411", "3"]}
 {"cmd": "nod", "args": ["1411"]}
-{"cmd": "print", "args": ["男性１", "不是的！"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_hard_01"]}
+{"cmd": "print", "args": ["男性", "不是的！"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["男性１", "跟平常的魔物不一樣！"]}
+{"cmd": "print", "args": ["男性", "跟平常的魔物不一樣！"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["男性１", "\n"]}
+{"cmd": "print", "args": ["男性", "\n"]}
 {"cmd": "face", "args": ["1411", "4"]}
-{"cmd": "print", "args": ["男性１", "總之有一隻很大的魔物往這邊飛來了！"]}
+{"cmd": "print", "args": ["男性", "總之有一隻很大的魔物往這邊飛來了！"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["男性１", "\n來不及逃啊！"]}
+{"cmd": "print", "args": ["男性", "\n來不及逃啊！"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["男性１", "大家趕快先躲在家裡吧！"]}
+{"cmd": "print", "args": ["男性", "大家趕快先躲在家裡吧！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["611"]}
 {"cmd": "bust", "args": ["611", "0"]}
@@ -1272,6 +1318,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_083"]}
 {"cmd": "face", "args": ["611", "4"]}
 {"cmd": "nod", "args": ["611"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["女性２", "好了，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["女性２", "別站著發呆，快一點！"]}
@@ -1328,6 +1375,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_089"]}
 {"cmd": "face", "args": ["106012", "1"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "好，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["凱留", "我答應妳。"]}
@@ -1345,6 +1393,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_091"]}
 {"cmd": "face", "args": ["106012", "1"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_step_dirt_move_01"]}
 {"cmd": "print", "args": ["凱留", "嗯。"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["凱留", "\n那麼，"]}
@@ -1352,18 +1401,20 @@
 {"cmd": "print", "args": ["凱留", "我去去就回。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "2.5", "1"]}
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "background", "args": ["500140"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "se", "args": ["amb_adv_wind_01"]}
 {"cmd": "chara_full", "args": ["106012", "C", "3"]}
 {"cmd": "fadein", "args": ["106012", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M175_Ver2", "0", "0", "0", "1"]}
 {"cmd": "focus", "args": ["106012"]}
 {"cmd": "bust", "args": ["106012", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_092"]}
@@ -1396,6 +1447,7 @@
 {"cmd": "vo", "args": ["vo_adv_1806003_095"]}
 {"cmd": "face", "args": ["106012", "1"]}
 {"cmd": "nod", "args": ["106012"]}
+{"cmd": "se", "args": ["se_adv_stepadd_cloth_norm_01_move_01"]}
 {"cmd": "print", "args": ["凱留", "也是呢。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["凱留", "\n你跟我不一樣，"]}
@@ -1431,7 +1483,7 @@
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "text_size", "args": ["50"]}
 {"cmd": "window_visible", "args": ["true"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_01"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "1"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -1481,15 +1533,16 @@
 {"cmd": "print", "args": ["凱留", "要盡早讓村子裡的人安心才行呢。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "bgm", "args": ["stop", "3"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_01", "1"]}
 {"cmd": "effect", "args": ["0006", "se_adv_whiteout_01"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "background", "args": ["500271"]}
 {"cmd": "effect_delete", "args": ["0006"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "white_in", "args": []}
-{"cmd": "amb", "args": ["amb_adv_wind_03"]}
+{"cmd": "se", "args": ["amb_adv_wind_03"]}
 {"cmd": "vo_effect", "args": ["6"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "bgm", "args": ["bgm_M335A", "0", "0", "1", "0.5"]}
@@ -1521,13 +1574,12 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "vo_effect", "args": ["0"]}
-{"cmd": "amb_stop", "args": ["1"]}
-{"cmd": "bgm", "args": ["stop", "2", "1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_03", "1"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "background", "args": ["500140"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "white_in", "args": []}
-{"cmd": "amb", "args": ["amb_adv_wind_02"]}
+{"cmd": "se", "args": ["amb_adv_wind_01"]}
 {"cmd": "choice", "args": ["全新的……鑰匙。", "12"]}
 {"cmd": "tag", "args": ["12"]}
 {"cmd": "chara_full", "args": ["106012", "C", "1"]}
@@ -1550,32 +1602,35 @@
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["「詠唱吧──」", "13"]}
 {"cmd": "tag", "args": ["13"]}
+{"cmd": "bgm", "args": ["stop", "2", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect_delete", "args": ["0076", "15"]}
 {"cmd": "fadeout", "args": ["106012", "30"]}
 {"cmd": "black_out", "args": ["1", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_01", "1"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
 {"cmd": "black_out", "args": ["1", "0.5"]}
-{"cmd": "movie", "args": ["180500301"]}
+{"cmd": "movie", "args": ["180600301"]}
 {"cmd": "black_out", "args": ["1", "0.3"]}
 {"cmd": "background", "args": ["500140"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "black_in", "args": []}
+{"cmd": "se", "args": ["amb_adv_wind_01"]}
 {"cmd": "chara_full", "args": ["180611", "C", "1"]}
 {"cmd": "fadein", "args": ["180611", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M336"]}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_105"]}
 {"cmd": "face", "args": ["180611", "1"]}
-{"cmd": "print", "args": ["凱留", "要是沒有我在這裡的話，"]}
+{"cmd": "print", "args": ["凱留", "要是沒有我擋在這裡的話，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["凱留", "你應該也是"]}
+{"cmd": "print", "args": ["凱留", "\n你應該"]}
 {"cmd": "wait", "args": ["10"]}
-{"cmd": "print", "args": ["凱留", "\n可以體驗到橫行無阻的強大感吧。"]}
+{"cmd": "print", "args": ["凱留", "可以體驗到橫行無阻的強大感吧。"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["凱留", "\n你的運氣還真不好呢。"]}
+{"cmd": "print", "args": ["凱留", "\n運氣還真不好呢。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "0"]}
@@ -1585,13 +1640,17 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
 {"cmd": "fadeout", "args": ["180611", "30"]}
+{"cmd": "se", "args": ["se_adv_move_fast_01"]}
 {"cmd": "se", "args": ["se_adv_move_fast_02"]}
 {"cmd": "bg_pan", "args": ["0", "-150", "15"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_01", "2"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "bg_pan", "args": ["-150", "0", "0"]}
 {"cmd": "bg_color", "args": ["255", "255", "255"]}
 {"cmd": "still_unit", "args": ["180631"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "se", "args": ["amb_adv_strong_wind_01"]}
+{"cmd": "se", "args": ["amb_adv_wind_04"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["180611"]}
@@ -1632,7 +1691,8 @@
 {"cmd": "change_window", "args": ["3"]}
 {"cmd": "text_size", "args": ["50"]}
 {"cmd": "window_visible", "args": ["true"]}
-{"cmd": "se", "args": ["se_adv_magic_anna_01"]}
+{"cmd": "se", "args": ["se_adv_magic_anna_03"]}
+{"cmd": "se", "args": ["se_adv_magic_gather_01"]}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_110"]}
@@ -1643,11 +1703,12 @@
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "text_size", "args": ["23"]}
 {"cmd": "window_visible", "args": ["true"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_02"]}
 {"cmd": "focus", "args": ["1614"]}
 {"cmd": "bust", "args": ["1614", "1"]}
 {"cmd": "face", "args": ["1614", "1"]}
 {"cmd": "print", "args": ["魔物", "──嘎喔喔喔喔喔！"]}
+{"cmd": "se", "args": ["se_adv_creature_flap_01"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "1"]}
@@ -1663,12 +1724,11 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_magic_cmn_medium_01"]}
-{"cmd": "se", "args": ["se_adv_kyaru_impact_01"]}
 {"cmd": "white_out", "args": ["0.5", "0.2"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "change_window", "args": ["3"]}
 {"cmd": "text_size", "args": ["38"]}
-{"cmd": "se", "args": ["se_adv_magic_anna_03"]}
+{"cmd": "se", "args": ["se_adv_magic_charge_01"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "1"]}
@@ -1679,7 +1739,8 @@
 {"cmd": "print", "args": ["凱留", "炸裂────！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "se", "args": ["se_adv_kyaru_magic_02"]}
+{"cmd": "se_pause", "args": ["se_adv_kyaru_impact_01", "0.2"]}
+{"cmd": "se", "args": ["se_adv_kyaru_impact_02"]}
 {"cmd": "shake_loop", "args": []}
 {"cmd": "white_out", "args": ["0.5", "0.2"]}
 {"cmd": "white_in", "args": []}
@@ -1688,26 +1749,32 @@
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "text_size", "args": ["23"]}
 {"cmd": "window_visible", "args": ["true"]}
-{"cmd": "se", "args": ["se_adv_creature_cmn_04"]}
+{"cmd": "se", "args": ["se_adv_creature_bird_03"]}
 {"cmd": "focus", "args": ["1614"]}
 {"cmd": "bust", "args": ["1614", "1"]}
 {"cmd": "face", "args": ["1614", "1"]}
 {"cmd": "print", "args": ["魔物", "──嘎喔喔喔喔喔！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["FALSE"]}
+{"cmd": "bgm", "args": ["stop", "2.5"]}
+{"cmd": "se_pause", "args": ["amb_adv_strong_wind_01"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_04", "1"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "background", "args": ["500140"]}
 {"cmd": "still_unit", "args": ["end"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "se", "args": ["amb_adv_wind_01"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "chara_full", "args": ["180611", "C", "1"]}
 {"cmd": "fadein", "args": ["180611", "30"]}
 {"cmd": "window_visible", "args": ["TRUE"]}
+{"cmd": "bgm", "args": ["bgm_M164", "0", "0", "1", "0"]}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_113"]}
 {"cmd": "face", "args": ["180611", "1"]}
 {"cmd": "nod", "args": ["180611"]}
+{"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
 {"cmd": "print", "args": ["凱留", "哈啊……"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["凱留", "總算打倒了。"]}
@@ -1725,9 +1792,11 @@
 {"cmd": "print", "args": ["凱留", "吵、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "pop", "args": ["180611"]}
+{"cmd": "se", "args": ["se_adv_rabbit_jump_01"]}
 {"cmd": "print", "args": ["凱留", "吵死了！"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "\n那種事情不用一一說出來！"]}
+{"cmd": "se_pause", "args": ["se_adv_rabbit_jump_01"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["180611"]}
 {"cmd": "bust", "args": ["180611", "0"]}
@@ -1750,6 +1819,7 @@
 {"cmd": "bust", "args": ["180611", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1806003_116"]}
 {"cmd": "face", "args": ["180611", "6"]}
+{"cmd": "se", "args": ["se_adv_cloth_move_normal_01"]}
 {"cmd": "print", "args": ["凱留", "唔、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["凱留", "唔唔……"]}
@@ -1791,6 +1861,7 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_01", "1"]}
+{"cmd": "bgm", "args": ["stop", "1", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
 {"cmd": "end", "args": []}
