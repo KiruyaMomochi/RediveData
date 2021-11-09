@@ -1,5 +1,5 @@
 {"cmd": "title", "args": ["碧 第3話"]}
-{"cmd": "outline", "args": ["碧為了交朋友而做了許多秘密武器，但最後卻都以失敗告終。{0}被即使如此沮喪，卻仍暢談著對交朋友所抱有的熱忱的碧給打動了，因此約好要再次幫助她。"]}
+{"cmd": "outline", "args": ["碧為了交朋友而做了許多秘密武器，但最後卻都以失敗告終。碧即使如此沮喪，卻仍暢談著對交朋友所抱有的熱忱，{0}被這點打動，因此約好要再次幫助她。"]}
 {"cmd": "background", "args": ["500170"]}
 {"cmd": "amb", "args": ["amb_adv_forest_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
@@ -31,7 +31,7 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_002"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "我把它取名為『朋友培養盔甲』！"]}
+{"cmd": "print", "args": ["碧", "我把它取名為「朋友培養盔甲」！"]}
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
@@ -84,7 +84,7 @@
 {"cmd": "face", "args": ["104011", "1"]}
 {"cmd": "print", "args": ["碧", "首先，當遇到陌生人時，"]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["碧", "\n我會說『你能成為我的朋友嗎』。"]}
+{"cmd": "print", "args": ["碧", "\n我會說「你能成為我的朋友嗎」。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -95,8 +95,9 @@
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "因為我的存在價值比掉落的眉毛還要微小。"]}
+{"cmd": "print", "args": ["碧", "因為我的存在價值，"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "比掉落的眉毛還要微小。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["妳會這樣想很奇怪。", "3"]}
 {"cmd": "tag", "args": ["3"]}
@@ -111,22 +112,24 @@
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "2"]}
-{"cmd": "print", "args": ["碧", "那麼對方就會看到我身上穿著這副盔甲！"]}
+{"cmd": "print", "args": ["碧", "那麼對方就會看到，"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "我身上穿著這副盔甲！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_009"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "他會想說『這、這傢伙，竟然一直穿著這麼重的盔甲"]}
-{"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["碧", "\n邊說希望我能成為他的朋友嗎……！』，並因此大為震驚，"]}
+{"cmd": "print", "args": ["碧", "他會想說「這、這傢伙，竟然一直穿著這麼重的盔甲，"]}
+{"cmd": "wait", "args": ["75"]}
+{"cmd": "print", "args": ["碧", "\n一邊說希望我能成為他的朋友嗎……！」並因此大為震驚，"]}
 {"cmd": "wait", "args": ["90"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "2"]}
 {"cmd": "jump", "args": ["104011", "2"]}
-{"cmd": "print", "args": ["碧", "接著對我說「讓我成為你的朋友吧！」"]}
+{"cmd": "print", "args": ["碧", "接著對我說"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "「讓我成為你的朋友吧！」"]}
 {"cmd": "touch", "args": []}
 {"cmd": "effect_delete", "args": ["0022", "30"]}
 {"cmd": "choice", "args": ["這個論點也很奇怪。", "4"]}
@@ -174,7 +177,13 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_013"]}
 {"cmd": "face", "args": ["104011", "1"]}
-{"cmd": "print", "args": ["碧", "彈簧的彈性比想像中更強……嗚哇！"]}
+{"cmd": "print", "args": ["碧", "{0}，這個，"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "\n彈簧的彈性比想像中更強……"]}
+{"cmd": "wait", "args": ["105"]}
+{"cmd": "face", "args": ["104011", "6"]}
+{"cmd": "sway", "args": ["104011"]}
+{"cmd": "print", "args": ["碧", "嗚哇！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_spring_gypsum_01"]}
@@ -207,10 +216,11 @@
 {"cmd": "face", "args": ["104011", "4"]}
 {"cmd": "print", "args": ["碧", "呼、"]}
 {"cmd": "nod", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "呼……受您照顧了……"]}
+{"cmd": "print", "args": ["碧", "呼……給你添麻煩了……"]}
 {"cmd": "wait", "args": ["75"]}
-{"cmd": "print", "args": ["碧", "\n這、這個盔甲很危險，還是把它封印好了……"]}
+{"cmd": "print", "args": ["碧", "\n這、這個盔甲很危險，"]}
 {"cmd": "wait", "args": ["90"]}
+{"cmd": "print", "args": ["碧", "還是把它封印好了……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -230,9 +240,9 @@
 {"cmd": "vo", "args": ["vo_adv_1040003_017"]}
 {"cmd": "face", "args": ["104011", "1"]}
 {"cmd": "emotion", "args": ["twinkle1_R", "104011", "-115", "505", "se_adv_emote_twinkle_01"]}
-{"cmd": "print", "args": ["碧", "接下來的計劃"]}
+{"cmd": "print", "args": ["碧", "接下來的計劃，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["碧", "\n名叫『從流氓手中救出朋友大作戰』！"]}
+{"cmd": "print", "args": ["碧", "\n名叫「從流氓手中救出朋友大作戰」！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "touch", "args": []}
 {"cmd": "bgm", "args": ["stop", "1"]}
@@ -279,9 +289,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_021"]}
 {"cmd": "face", "args": ["104011", "1"]}
-{"cmd": "print", "args": ["碧", "我扮演流氓，你扮演"]}
+{"cmd": "print", "args": ["碧", "我扮演流氓，"]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["碧", "\n那位被流氓恐嚇的受害者吧！"]}
+{"cmd": "print", "args": ["碧", "\n你扮演那位被流氓恐嚇的受害者吧！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -293,7 +303,7 @@
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "eye_open", "args": ["True"]}
-{"cmd": "print", "args": ["碧", "啊！ 好累啊！把我從圖書館借的書拿去延期！"]}
+{"cmd": "print", "args": ["碧", "啊！好煩啊！要把我從圖書館借的書拿去延期！"]}
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["這是流氓的形象嗎……", "6"]}
@@ -321,8 +331,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_024"]}
 {"cmd": "face", "args": ["104011", "6"]}
-{"cmd": "print", "args": ["碧", "咦、咦……沒有零錢聲……"]}
+{"cmd": "print", "args": ["碧", "咦、咦……"]}
 {"cmd": "wait", "args": ["60"]}
+{"cmd": "print", "args": ["碧", "沒有零錢聲……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -348,8 +359,9 @@
 {"cmd": "jump", "args": ["104011"]}
 {"cmd": "print", "args": ["碧", "跳得更高一點！"]}
 {"cmd": "wait", "args": ["75"]}
-{"cmd": "print", "args": ["碧", "\n嗨呦！嗨呦！！"]}
+{"cmd": "print", "args": ["碧", "\n嗨呦！{0}！"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "嗨呦！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "se", "args": ["se_adv_mie_01"]}
 {"cmd": "focus", "args": ["104011"]}
@@ -365,7 +377,7 @@
 {"cmd": "face", "args": ["104011", "6"]}
 {"cmd": "print", "args": ["碧", "咦？"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["碧", "\n怎麼了？"]}
+{"cmd": "print", "args": ["碧", "\n{0}，怎麼了？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["……這樣沒人能演幫助受害者的角色啊……？", "7"]}
 {"cmd": "tag", "args": ["7"]}
@@ -374,8 +386,9 @@
 {"cmd": "vo", "args": ["vo_adv_1040003_028"]}
 {"cmd": "face", "args": ["104011", "6"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "104011", "15", "650", "se_adv_emote_common_01"]}
-{"cmd": "print", "args": ["碧", "哈……！我沒有發現呢！"]}
+{"cmd": "print", "args": ["碧", "啊……！"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "我沒有發現呢！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -405,7 +418,7 @@
 {"cmd": "face", "args": ["104011", "3"]}
 {"cmd": "print", "args": ["碧", "我還有其他計劃！這是最後一個計劃了！"]}
 {"cmd": "wait", "args": ["75"]}
-{"cmd": "print", "args": ["碧", "\n名叫『突破極限交朋友的絕命賽』！"]}
+{"cmd": "print", "args": ["碧", "\n名叫「突破極限交朋友的絕命賽」！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
@@ -418,17 +431,19 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_032"]}
 {"cmd": "face", "args": ["104011", "2"]}
-{"cmd": "print", "args": ["碧", "這裡有一個開關。一按下這個開關，"]}
+{"cmd": "print", "args": ["碧", "這裡有一個開關。"]}
 {"cmd": "wait", "args": ["45"]}
+{"cmd": "print", "args": ["碧", "一按下這個開關，"]}
+{"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n10秒之後就會有木樁"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["碧", "\n從這個裝置彈出來。"]}
+{"cmd": "print", "args": ["碧", "從這個裝置彈出來。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_033"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "在那之前沒有說出『請和我做朋友』的話，"]}
+{"cmd": "print", "args": ["碧", "在那之前沒有說出「請和我做朋友」的話，"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n這個裝置就不會停止。"]}
 {"cmd": "touch", "args": []}
@@ -437,7 +452,7 @@
 {"cmd": "vo", "args": ["vo_adv_1040003_034"]}
 {"cmd": "face", "args": ["104011", "3"]}
 {"cmd": "jump", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "如果超過時限，被彈出來的木樁撞擊的"]}
+{"cmd": "print", "args": ["碧", "如果超過時限而被彈出來的木樁撞擊，"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n我就會掉到深達十公尺的洞穴裡面！"]}
 {"cmd": "wait", "args": ["90"]}
@@ -456,8 +471,9 @@
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "不不不，交朋友更要我的命啊……"]}
+{"cmd": "print", "args": ["碧", "不不不，"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "交朋友更要我的命啊……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -503,7 +519,7 @@
 {"cmd": "wait", "args": ["110"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "7"]}
-{"cmd": "print", "args": ["碧", "不是，和我……和我做……"]}
+{"cmd": "print", "args": ["碧", "不是，和我……和我坐……"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["碧", "\n和我坐在這……"]}
 {"cmd": "touch", "args": []}
@@ -521,8 +537,9 @@
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["碧", "\n萵苣！"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "啊啊―，我不行了！"]}
+{"cmd": "print", "args": ["碧", "啊啊――"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "我不行了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "se", "args": ["se_adv_clock_alram_01"]}
 {"cmd": "choice", "args": ["幫助碧。", "8"]}
@@ -560,11 +577,11 @@
 {"cmd": "vo", "args": ["vo_adv_1040003_042"]}
 {"cmd": "face", "args": ["104011", "6"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "104011", "15", "650", "se_adv_emote_common_01"]}
-{"cmd": "print", "args": ["碧", "啊，不好了！我忘記我把"]}
+{"cmd": "print", "args": ["碧", "啊，不好了！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "『有我在喔好朋友1號』\n放在那裡了！"]}
+{"cmd": "print", "args": ["碧", "我忘記我把「有我在喔好朋友1號」放在那裡了！\n"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["104011", "30"]}
 {"cmd": "effect", "args": ["38", "se_adv_transition_01"]}
@@ -584,9 +601,9 @@
 {"cmd": "shake", "args": ["104011"]}
 {"cmd": "print", "args": ["碧", "啊啊――――！"]}
 {"cmd": "wait", "args": ["75"]}
-{"cmd": "print", "args": ["碧", "\n有我在喔好朋友1號"]}
+{"cmd": "print", "args": ["碧", "\n「有我在喔好朋友1號」"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["碧", "\n被木樁推入地獄了～！"]}
+{"cmd": "print", "args": ["碧", "被木樁推入地獄了～！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "bgm", "args": ["bgm_M19"]}
 {"cmd": "focus", "args": ["104011"]}
@@ -595,9 +612,11 @@
 {"cmd": "face", "args": ["104011", "4"]}
 {"cmd": "emotion", "args": ["drop1_R", "104011", "85", "650", "se_adv_emote_drop_01"]}
 {"cmd": "nod", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "嗚、嗚嗚……我為了交朋友而製作的"]}
-{"cmd": "wait", "args": ["135"]}
-{"cmd": "print", "args": ["碧", "\n練習對象……"]}
+{"cmd": "print", "args": ["碧", "嗚、嗚嗚……"]}
+{"cmd": "wait", "args": ["90"]}
+{"cmd": "print", "args": ["碧", "\n我為了交朋友而製作的，"]}
+{"cmd": "wait", "args": ["75"]}
+{"cmd": "print", "args": ["碧", "僅有的練習對象……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -627,9 +646,8 @@
 {"cmd": "print", "args": ["碧", "有一個叫做森林守衛的"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["碧", "精靈族公會。"]}
-{"cmd": "token", "args": []}
-{"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "5"]}
 {"cmd": "print", "args": ["碧", "我有參加這個公會，"]}
 {"cmd": "wait", "args": ["30"]}
@@ -670,7 +688,7 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040003_050"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "『有我在喔好朋友1號』……"]}
+{"cmd": "print", "args": ["碧", "「有我在喔好朋友1號」……"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n製造一個新的要多少時間呢……"]}
 {"cmd": "touch", "args": []}
@@ -683,9 +701,13 @@
 {"cmd": "effect", "args": ["9"]}
 {"cmd": "emotion", "args": ["exclamation1_R", "104011", "15", "650", "se_adv_emote_common_01"]}
 {"cmd": "sway", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "咦―――！不、不愧是BB團的"]}
+{"cmd": "print", "args": ["碧", "咦―――！"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "\n不、"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "不愧是BB團的"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["碧", "\n團長……"]}
+{"cmd": "print", "args": ["碧", "團長……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -696,9 +718,9 @@
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "那不如你以後就叫"]}
+{"cmd": "print", "args": ["碧", "那不如我以後就叫{0}"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["碧", "\n『有我在喔好朋友2號』好了……"]}
+{"cmd": "print", "args": ["碧", "「有我在喔好朋友2號先生」好了……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_emote_question_02"]}
@@ -720,7 +742,7 @@
 {"cmd": "focus", "args": ["0"]}
 {"cmd": "bust", "args": ["0", "0"]}
 {"cmd": "face", "args": ["0", "1"]}
-{"cmd": "print", "args": ["旁白", "就這樣，碧和{0}的\n交朋友計劃又向前邁進了一步……"]}
+{"cmd": "print", "args": ["旁白", "就這樣，\n碧和{0}的交朋友計劃又向前邁進了一步……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "amb_stop", "args": ["1"]}

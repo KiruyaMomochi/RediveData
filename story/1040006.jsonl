@@ -13,7 +13,7 @@
 {"cmd": "vo", "args": ["vo_adv_1040006_000"]}
 {"cmd": "face", "args": ["104011", "2"]}
 {"cmd": "pop", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "午安！"]}
+{"cmd": "print", "args": ["碧", "午安，{0}！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "1"]}
@@ -35,7 +35,7 @@
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["碧", "\n"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "今天早上，森林入口的大樹被弄倒了。"]}
+{"cmd": "print", "args": ["碧", "今天早上，森林入口的某棵大樹倒下了。"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
@@ -43,9 +43,9 @@
 {"cmd": "vo", "args": ["vo_adv_1040006_003"]}
 {"cmd": "face", "args": ["104011", "3"]}
 {"cmd": "eye_open", "args": ["False"]}
-{"cmd": "print", "args": ["碧", "從那棵樹被弄倒來看，"]}
+{"cmd": "print", "args": ["碧", "那棵樹會倒下，"]}
 {"cmd": "wait", "args": ["90"]}
-{"cmd": "print", "args": ["碧", "\n有可能是部分結界損壞了……"]}
+{"cmd": "print", "args": ["碧", "\n有可能是某個部分的結界損壞了……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "touch", "args": []}
 {"cmd": "eye_open", "args": ["true"]}
@@ -136,7 +136,7 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_007"]}
 {"cmd": "face", "args": ["104011", "6"]}
-{"cmd": "print", "args": ["碧", "呀─、{0}！"]}
+{"cmd": "print", "args": ["碧", "呀，{0}！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
@@ -165,8 +165,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_010"]}
 {"cmd": "face", "args": ["104011", "1"]}
-{"cmd": "print", "args": ["碧", "啊，對方又攻擊了！"]}
+{"cmd": "print", "args": ["碧", "啊，"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "{0}，對方又攻過來了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["迎戰。", "2"]}
 {"cmd": "tag", "args": ["2"]}
@@ -248,14 +249,14 @@
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["碧", "\n我最重視的BB團和…… "]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["碧", "\n你，必須由我來守護！"]}
+{"cmd": "print", "args": ["碧", "\n{0}，必須由我來守護！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_016"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "現在要……擊敗對方才贏！"]}
+{"cmd": "print", "args": ["碧", "現在要……擊敗對方才行！"]}
 {"cmd": "wait", "args": ["90"]}
 {"cmd": "print", "args": ["碧", "\n使用特殊的箭……"]}
 {"cmd": "touch", "args": []}
@@ -276,8 +277,9 @@
 {"cmd": "bust", "args": ["104011", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_018"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "看招……！退魔之箭！"]}
+{"cmd": "print", "args": ["碧", "看招……！"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["碧", "退魔之箭！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_magic_holy_small_2"]}
@@ -312,8 +314,9 @@
 {"cmd": "bust", "args": ["104011", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_019"]}
 {"cmd": "face", "args": ["104011", "6"]}
-{"cmd": "print", "args": ["碧", "太好了，射中了！"]}
+{"cmd": "print", "args": ["碧", "太好了，"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "射中了！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01"]}
@@ -327,8 +330,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_020"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "怎麼樣……我做到了吧……"]}
+{"cmd": "print", "args": ["碧", "怎麼樣……"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["碧", "我做到了吧……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["104011", "30"]}
 {"cmd": "chara_full", "args": ["1611", "C", "1"]}
@@ -380,7 +384,7 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_023"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "請按下那邊的開關！"]}
+{"cmd": "print", "args": ["碧", "{0}！\n請按下那邊的開關！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["我知道了。", "4"]}
 {"cmd": "tag", "args": ["4"]}
@@ -394,9 +398,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_024"]}
 {"cmd": "face", "args": ["104011", "3"]}
-{"cmd": "print", "args": ["碧", "剛才按的就是之前在BB團的特訓時使用過的"]}
+{"cmd": "print", "args": ["碧", "剛才按的就是之前在BB團的特訓時使用過的，"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["碧", "\n『突破極限交朋友的絕命賽』的開關！"]}
+{"cmd": "print", "args": ["碧", "\n「突破極限交朋友的絕命賽」的開關！"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["碧", "\n只要一按，木樁就會飛過來……！"]}
 {"cmd": "touch", "args": []}
@@ -431,17 +435,25 @@
 {"cmd": "face", "args": ["104011", "4"]}
 {"cmd": "print", "args": ["碧", "呼、"]}
 {"cmd": "nod", "args": ["104011"]}
-{"cmd": "print", "args": ["碧", "呼、好不容易……打敗了……"]}
+{"cmd": "print", "args": ["碧", "呼、好不容易……打贏了……"]}
 {"cmd": "wait", "args": ["100"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104011"]}
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_026"]}
 {"cmd": "face", "args": ["104011", "4"]}
-{"cmd": "print", "args": ["碧", "謝、謝謝你……"]}
+{"cmd": "print", "args": ["碧", "啊，{0}……"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["碧", "\n啊哈哈……腳還在發抖……哆哆嗦嗦的……"]}
+{"cmd": "print", "args": ["碧", "\n謝、謝謝你……"]}
 {"cmd": "wait", "args": ["45"]}
+{"cmd": "print", "args": ["碧", "\n"]}
+{"cmd": "face", "args": ["104011", "2"]}
+{"cmd": "print", "args": ["碧", "啊哈哈……"]}
+{"cmd": "wait", "args": ["45"]}
+{"cmd": "shake", "args": ["104011"]}
+{"cmd": "print", "args": ["碧", "腳還在發抖……"]}
+{"cmd": "wait", "args": ["60"]}
+{"cmd": "print", "args": ["碧", "哆哆嗦嗦的……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["104011", "30"]}
 {"cmd": "se", "args": ["se_adv_step_leaves_move_01"]}
@@ -463,9 +475,9 @@
 {"cmd": "face", "args": ["104011", "4"]}
 {"cmd": "print", "args": ["碧", "請答應我你不會消失不見…… "]}
 {"cmd": "wait", "args": ["90"]}
-{"cmd": "print", "args": ["碧", "\n就算我因為你的保護而獲救，我 "]}
+{"cmd": "print", "args": ["碧", "\n就算我因為你的保護而獲救， "]}
 {"cmd": "wait", "args": ["90"]}
-{"cmd": "print", "args": ["碧", "\n也不會很開心……"]}
+{"cmd": "print", "args": ["碧", "\n我、也不會很開心……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["我答應妳。", "5"]}
 {"cmd": "tag", "args": ["5"]}
@@ -474,8 +486,9 @@
 {"cmd": "bust", "args": ["104011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1040006_029"]}
 {"cmd": "face", "args": ["104011", "2"]}
-{"cmd": "print", "args": ["碧", "好的！因為BB團是……永垂不朽的！"]}
+{"cmd": "print", "args": ["碧", "好的！因為BB團是……"]}
 {"cmd": "wait", "args": ["105"]}
+{"cmd": "print", "args": ["碧", "永垂不朽的！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "effect_delete", "args": ["0044", "30"]}
 {"cmd": "fadeout", "args": ["104011", "30"]}
