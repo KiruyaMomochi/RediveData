@@ -1,25 +1,33 @@
-{"cmd": "title", "args": ["空花（黑色魅力） 第3話"]}
+{"cmd": "title", "args": ["空花（黑暗） 第3話"]}
 {"cmd": "outline", "args": ["空花不斷變成黑暗被虐狂，最後終於無法恢復原狀了。就在這時候，反逆獸出現，讓空花不禁開始哀怨自己的無力。不過，在感受到{0}的溫柔之後，她再次變身成了魔法少女。"]}
 {"cmd": "background", "args": ["500010"]}
-{"cmd": "amb", "args": ["amb_adv_town_day_01"]}
+{"cmd": "se", "args": ["amb_adv_town_day_01"]}
 {"cmd": "bg_pan", "args": ["-170", "0"]}
 {"cmd": "situation", "args": ["打破黑暗的被虐狂"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["0"]}
 {"cmd": "bust", "args": ["0", "0"]}
 {"cmd": "face", "args": ["0", "1"]}
-{"cmd": "print", "args": ["旁白", "這幾天，空花不斷陷入黑暗之力的影響。\n這每次都讓城裡的人覺醒承受虐狂。\n而今天也一樣──"]}
+{"cmd": "print", "args": ["旁白", "這幾天，空花不斷陷入黑暗力量的影響。"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["旁白", "\n這每次都讓城裡的人覺醒成被虐狂。"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["旁白", "\n而今天也一樣──"]}
+{"cmd": "wait", "args": ["15"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "se", "args": ["se_adv_magic_dark_aura_01"]}
 {"cmd": "effect", "args": ["0077"]}
 {"cmd": "chara_full", "args": ["413", "LC", "1"]}
 {"cmd": "chara_full", "args": ["411", "RC", "1"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M528", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["413"]}
 {"cmd": "bust", "args": ["413", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_000"]}
 {"cmd": "face", "args": ["413", "1"]}
+{"cmd": "emotion", "args": ["note1_L", "413", "-75", "495", "se_adv_emote_note_01"]}
 {"cmd": "print", "args": ["女性１", "最近工作得越來越開心。"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["女性１", "\n就算搞砸事情被罵，"]}
@@ -31,7 +39,7 @@
 {"cmd": "focus", "args": ["411"]}
 {"cmd": "bust", "args": ["411", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_001"]}
-{"cmd": "face", "args": ["411", "1"]}
+{"cmd": "face", "args": ["411", "2"]}
 {"cmd": "print", "args": ["女性２", "我甚至覺得被罵時候身體狀況更好，"]}
 {"cmd": "wait", "args": ["80"]}
 {"cmd": "print", "args": ["女性２", "\n渾身舒服到快升天了……"]}
@@ -48,11 +56,14 @@
 {"cmd": "bust", "args": ["311", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_002"]}
 {"cmd": "face", "args": ["311", "1"]}
+{"cmd": "nod", "args": ["311"]}
 {"cmd": "print", "args": ["男性１", "嗨，"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["男性１", "今天也要來打一場嗎？"]}
 {"cmd": "wait", "args": ["65"]}
-{"cmd": "print", "args": ["男性１", "\n讓你見識一下我有多頑強……"]}
+{"cmd": "print", "args": ["男性１", "\n"]}
+{"cmd": "face", "args": ["311", "2"]}
+{"cmd": "print", "args": ["男性１", "讓你見識一下我有多頑強……"]}
 {"cmd": "wait", "args": ["80"]}
 {"cmd": "print", "args": ["男性１", "嘻嘻嘻……♪"]}
 {"cmd": "touch", "args": []}
@@ -64,7 +75,9 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["男性２", "可是你都只顧著防禦而已啊。"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["男性２", "\n偶爾也該"]}
+{"cmd": "print", "args": ["男性２", "\n"]}
+{"cmd": "face", "args": ["1011", "5"]}
+{"cmd": "print", "args": ["男性２", "偶爾也該"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["男性２", "進攻一下吧……"]}
 {"cmd": "wait", "args": ["55"]}
@@ -74,26 +87,29 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_004"]}
-{"cmd": "face", "args": ["104512", "1"]}
-{"cmd": "print", "args": ["黑暗空花", "虐待狂先生呢……"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "虐待狂先生……"]}
 {"cmd": "touch", "args": []}
-{"cmd": "choice", "args": ["○▼□◆△✕〇■！", "1"]}
+{"cmd": "choice", "args": ["○▼□◆△×〇■！", "1"]}
 {"cmd": "tag", "args": ["1"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_005"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "pop", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "嗚！"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n怎麼才剛碰面就這樣！？"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n謝謝你！"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "2"]}
+{"cmd": "print", "args": ["黑暗空花", "謝謝你！"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "空花"]}
 {"cmd": "wait", "args": ["10"]}
@@ -102,7 +118,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_006"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生真是不簡單，"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["黑暗空花", "居然一眼見看穿空花的狀態，"]}
@@ -111,34 +127,40 @@
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "來滿足空花的慾望……！"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n好厲害……！"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "5"]}
+{"cmd": "print", "args": ["黑暗空花", "好厲害……！"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["黑暗空花", "真的"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "雖然"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "太棒了……"]}
+{"cmd": "print", "args": ["黑暗空花", "好厲害……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_007"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "可是……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "7.5", "1"]}
 {"cmd": "choice", "args": ["變不回去嗎……？", "2"]}
 {"cmd": "tag", "args": ["2"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_008"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "是的……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "\n看來……"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "是回不去了。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M97_Ver2", "0", "0", "0", "0"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_009"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "今天早上"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "醒來的時候"]}
@@ -150,10 +172,10 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_010"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "之前"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "被黑暗之力影響好幾次……"]}
+{"cmd": "print", "args": ["黑暗空花", "被黑暗力量影響好幾次……"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["黑暗空花", "\n現在空花"]}
 {"cmd": "wait", "args": ["20"]}
@@ -162,28 +184,31 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_011"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "昨天"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["黑暗空花", "也有忍住的……"]}
+{"cmd": "print", "args": ["黑暗空花", "應該也有忍住的才對……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_012"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "看來空花"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n已經完全墮入黑暗了。"]}
+{"cmd": "print", "args": ["黑暗空花", "\n已經完全染上黑暗了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_013"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "雖然沒有像"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "之前那樣失控，"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n不過現在從空花身上流出的黑暗之力，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "不過現在從空花身上流出的黑暗力量，"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["黑暗空花", "已經停不下來了……！"]}
 {"cmd": "touch", "args": []}
@@ -191,14 +216,15 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01", "180"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["911", "LC", "1"]}
-{"cmd": "chara_full", "args": ["811", "RC", "1"]}
+{"cmd": "chara_full", "args": ["911", "LC", "2"]}
+{"cmd": "chara_full", "args": ["811", "RC", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["911"]}
 {"cmd": "bust", "args": ["911", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_014"]}
-{"cmd": "face", "args": ["911", "1"]}
+{"cmd": "face", "args": ["911", "2"]}
+{"cmd": "emotion", "args": ["heart1_R", "911", "55", "570", "se_adv_emote_heart_01"]}
 {"cmd": "print", "args": ["地痞1", "嘻、"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["地痞1", "嘻嘻嘻嘻……！"]}
@@ -206,7 +232,7 @@
 {"cmd": "focus", "args": ["811"]}
 {"cmd": "bust", "args": ["811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_015"]}
-{"cmd": "face", "args": ["811", "1"]}
+{"cmd": "face", "args": ["811", "6"]}
 {"cmd": "print", "args": ["地痞2", "大、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["地痞2", "大哥────────────！"]}
@@ -221,9 +247,10 @@
 {"cmd": "bust", "args": ["712", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_016"]}
 {"cmd": "face", "args": ["712", "1"]}
+{"cmd": "nod", "args": ["712"]}
 {"cmd": "print", "args": ["士兵１", "快去！"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["士兵１", "快去請求支援！……"]}
+{"cmd": "print", "args": ["士兵１", "快去請求支援……"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["士兵１", "流口水……！"]}
 {"cmd": "touch", "args": []}
@@ -239,13 +266,13 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_018"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "再這樣下去，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "城裡的人"]}
@@ -255,19 +282,22 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_019"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "今天，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "呃……"]}
 {"cmd": "wait", "args": ["55"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "bgm", "args": ["stop", "4.8"]}
 {"cmd": "print", "args": ["黑暗空花", "空花是來"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "向你到別的。"]}
+{"cmd": "print", "args": ["黑暗空花", "向你道別的。"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M423", "0", "0", "1", "0.2"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_020"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "在找出變回去的辦法之前，"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["黑暗空花", "\n空花"]}
@@ -277,7 +307,8 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_021"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "很抱歉"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "之前給你添了那麼多麻煩，"]}
@@ -289,7 +320,8 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_022"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["exclamation1_R", "104512", "-5", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "……！"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "\n不行……！"]}
@@ -297,29 +329,37 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_023"]}
-{"cmd": "face", "args": ["104512", "1"]}
-{"cmd": "print", "args": ["黑暗空花", "不管你"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "不管虐待狂先生"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["黑暗空花", "虐待狂的天分再高，"]}
+{"cmd": "print", "args": ["黑暗空花", "是多麼與生俱來的天才虐待狂，"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["黑暗空花", "\n都不可能承受得住"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "都不可能承受得住"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "空花現在的受虐狂氣場！"]}
+{"cmd": "print", "args": ["黑暗空花", "空花現在的被虐狂氣場！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_024"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "要是連你也"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["黑暗空花", "變成受虐狂，"]}
+{"cmd": "print", "args": ["黑暗空花", "變成被虐狂，"]}
 {"cmd": "wait", "args": ["50"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["黑暗空花", "空花……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "window_visible", "args": ["false"]}
+{"cmd": "text_size", "args": ["40"]}
+{"cmd": "change_window", "args": ["3"]}
+{"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_025"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["黑暗空花", "沒辦法"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "忍受……！"]}
@@ -330,11 +370,12 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
+{"cmd": "chara_full", "args": ["104512", "RC", "4"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["C", "RC", "30"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
+{"cmd": "text_size", "args": ["23"]}
 {"cmd": "bright_change", "args": ["1", "50"]}
 {"cmd": "change_window", "args": ["2"]}
 {"cmd": "vo_effect", "args": ["3"]}
@@ -342,15 +383,18 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_026"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "不好意思，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生……！"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["黑暗空花", "\n請原諒"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "eye_open", "args": ["False"]}
+{"cmd": "print", "args": ["黑暗空花", "請原諒"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "空花自私的決定～～～～～！　"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2.3", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bright_change", "args": ["1", "100"]}
 {"cmd": "change_window", "args": ["1"]}
@@ -360,27 +404,30 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_027"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "eye_open", "args": ["True"]}
 {"cmd": "print", "args": ["黑暗空花", "……"]}
 {"cmd": "wait", "args": ["25"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["surprise1_L", "104512", "140", "555", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "什麼？"]}
 {"cmd": "wait", "args": ["20"]}
+{"cmd": "bgm", "args": ["bgm_M534"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生追上來了～！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_run_go_01"]}
 {"cmd": "change", "args": ["LC", "C", "30"]}
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_town_day_01", "1"]}
 {"cmd": "background", "args": ["500130"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "chara_full", "args": ["104512", "RC", "6"]}
 {"cmd": "se", "args": ["se_adv_step_concrete_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["C", "RC", "30"]}
@@ -389,14 +436,16 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_028"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "又、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "又追上來了……！"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "\n空花要跑得再快一點……！"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "\n一般來說，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "一般來說，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "這種時候應該要讓空花一個人靜一靜才對吧～！？"]}
 {"cmd": "touch", "args": []}
@@ -406,13 +455,13 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "background", "args": ["500160"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_seaside_01"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
+{"cmd": "se", "args": ["amb_adv_seaside_01"]}
+{"cmd": "chara_full", "args": ["104512", "RC", "6"]}
 {"cmd": "se", "args": ["se_adv_step_dirt_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["C", "RC", "30"]}
@@ -421,16 +470,17 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_029"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["sweat2_R", "104512", "85", "535", "se_adv_emote_sweat_02"]}
 {"cmd": "print", "args": ["黑暗空花", "嗚！？"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n距離又更近了……！？"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n虐待狂先生，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "虐待狂先生，"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["黑暗空花", "請你不要再管空花了～～"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "print", "args": ["黑暗空花", "～！"]}
+{"cmd": "print", "args": ["黑暗空花", "請你不要再管空花了～～～！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "se", "args": ["se_adv_step_dirt_run_go_01"]}
@@ -438,38 +488,45 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_seaside_01", "1"]}
 {"cmd": "background", "args": ["500170"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_outdoors_day_01"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
-{"cmd": "se", "args": ["se_adv_step_leaves_run_come_01"]}
-{"cmd": "wait", "args": ["15"]}
-{"cmd": "change", "args": ["C", "RC", "30"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_day_01"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "11.5"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_030"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "既、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "既然如此，"]}
 {"cmd": "wait", "args": ["20"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "空花躲在這附近……！"]}
-{"cmd": "wait", "args": ["70"]}
-{"cmd": "print", "args": ["黑暗空花", "\n這樣就沒問題了，"]}
+{"cmd": "wait", "args": ["20"]}
+{"cmd": "se", "args": ["se_adv_bush_03"]}
+{"cmd": "wait", "args": ["50"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "print", "args": ["黑暗空花", "這樣就沒問題了，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "虐待狂先生再厲害也不可能……"]}
+{"cmd": "print", "args": ["黑暗空花", "虐待狂先生再厲害也不可能發現……"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["黑暗空花", "\n……咦？"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "……咦？"]}
 {"cmd": "wait", "args": ["30"]}
+{"cmd": "bgm", "args": ["bgm_M192_03", "0", "0", "1"]}
 {"cmd": "print", "args": ["黑暗空花", "什麼時候"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "跑到了空花背後……？"]}
 {"cmd": "wait", "args": ["35"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "嗚嗚～～～！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -478,13 +535,13 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_day_01", "1"]}
 {"cmd": "background", "args": ["500201"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_restaurant_01"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
+{"cmd": "se", "args": ["amb_adv_wind_01"]}
+{"cmd": "chara_full", "args": ["104512", "RC", "5"]}
 {"cmd": "se", "args": ["se_adv_step_dirt_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["C", "RC", "30"]}
@@ -493,7 +550,8 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_031"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "5"]}
+{"cmd": "emotion", "args": ["heart1_R", "104512", "55", "505", "se_adv_emote_heart_01"]}
 {"cmd": "print", "args": ["黑暗空花", "嘻、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "嘻嘻嘻……"]}
@@ -502,13 +560,17 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "覺得越來越舒服……"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n啊！？"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "啊！？"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "這難道是，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生的新招數！？"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["黑暗空花", "\n追趕四處逃跑的空花，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "2"]}
+{"cmd": "print", "args": ["黑暗空花", "追趕四處逃跑的空花，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "享受空花害怕的樣子嗎！？"]}
 {"cmd": "touch", "args": []}
@@ -518,13 +580,13 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_01", "1"]}
 {"cmd": "background", "args": ["500541"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_wind_02"]}
-{"cmd": "chara_full", "args": ["104512", "RC", "1"]}
+{"cmd": "se", "args": ["amb_adv_wind_02"]}
+{"cmd": "chara_full", "args": ["104512", "RC", "2"]}
 {"cmd": "se", "args": ["se_adv_step_dirt_run_come_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "change", "args": ["C", "RC", "30"]}
@@ -533,9 +595,10 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_032"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "呼、"]}
 {"cmd": "wait", "args": ["20"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "呼……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "真不愧是人格異常的虐待狂……！"]}
@@ -544,7 +607,9 @@
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "追著空花跑這麼久……！"]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["黑暗空花", "\n空花"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "5"]}
+{"cmd": "print", "args": ["黑暗空花", "空花"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "差不多"]}
 {"cmd": "wait", "args": ["30"]}
@@ -558,42 +623,49 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_out"]}
 {"cmd": "transition", "args": ["18", "0.5"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "se_pause", "args": ["amb_adv_wind_02", "1"]}
 {"cmd": "background", "args": ["500012"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "se", "args": ["se_adv_transition_whoosh_small_in"]}
 {"cmd": "transition_resume", "args": []}
-{"cmd": "amb", "args": ["amb_adv_restaurant_01"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "se", "args": ["amb_adv_outdoors_night_01"]}
+{"cmd": "chara_full", "args": ["104512", "C", "2"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["stop", "12", "1"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_033"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "嗚，"]}
 {"cmd": "wait", "args": ["35"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "呼……"]}
 {"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["黑暗空花", "流口水……"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["黑暗空花", "\n結、"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "print", "args": ["黑暗空花", "結、"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "結果，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "又回到原來的地方了……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M358", "0", "0", "0", "0.2"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_034"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "虐、"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生……"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n為什麼要追空花跑……？"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n和空花待在一起，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "和空花待在一起，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "你也會變成被虐狂……"]}
 {"cmd": "touch", "args": []}
@@ -603,20 +675,25 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_035"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "啊嗚……！"]}
+{"cmd": "shake", "args": ["104512"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_036"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "多麼帥氣的台詞啊……！"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n簡直就像是在說："]}
+{"cmd": "print", "args": ["黑暗空花", "簡直就像是在說：\n"]}
+{"cmd": "face", "args": ["104512", "3"]}
+{"cmd": "print", "args": ["黑暗空花", "「空花，"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["黑暗空花", "「空花，我永遠不會放過妳。」"]}
+{"cmd": "print", "args": ["黑暗空花", "我永遠不會停止對妳的攻勢。」"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n完全展現了"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "2"]}
+{"cmd": "print", "args": ["黑暗空花", "完全展現了"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "一個虐待狂的決心……！"]}
 {"cmd": "touch", "args": []}
@@ -625,20 +702,25 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_037"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "呀啊……！"]}
+{"cmd": "shake", "args": ["104512"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_038"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "多麼強而有力的宣言啊……！"]}
 {"cmd": "wait", "args": ["55"]}
-{"cmd": "print", "args": ["黑暗空花", "\n就像是在說："]}
+{"cmd": "print", "args": ["黑暗空花", "就像是在說：\n"]}
+{"cmd": "face", "args": ["104512", "3"]}
+{"cmd": "print", "args": ["黑暗空花", "「空花，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "「受虐狂有妳一個人就夠了，空花。」"]}
+{"cmd": "print", "args": ["黑暗空花", "被虐狂有妳一個人就夠了。」"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n能感受到你"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "2"]}
+{"cmd": "print", "args": ["黑暗空花", "能感受到你"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "是一個敏銳的獵人，只盯著空花不放……！"]}
 {"cmd": "touch", "args": []}
@@ -646,19 +728,21 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_039"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生……"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["黑暗空花", "你其實是想救空花……？"]}
+{"cmd": "print", "args": ["黑暗空花", "你真的想幫助空花……？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_040"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "可是，"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "空花已經完全墮入黑暗──"]}
+{"cmd": "print", "args": ["黑暗空花", "空花已經完全染上黑暗──"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "2"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01", "180"]}
@@ -667,6 +751,7 @@
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M424", "0", "0", "1", "0.3"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -678,14 +763,15 @@
 {"cmd": "fadeout", "args": ["1611", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["413", "LC", "1"]}
-{"cmd": "chara_full", "args": ["411", "RC", "1"]}
+{"cmd": "chara_full", "args": ["413", "LC", "6"]}
+{"cmd": "chara_full", "args": ["411", "RC", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["413"]}
 {"cmd": "bust", "args": ["413", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_041"]}
-{"cmd": "face", "args": ["413", "1"]}
+{"cmd": "face", "args": ["413", "6"]}
+{"cmd": "emotion", "args": ["surprise1_L", "413", "140", "560", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["女性１", "怎、"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["女性１", "怎麼了！？"]}
@@ -698,15 +784,18 @@
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["女性１", "這下糟了……"]}
 {"cmd": "wait", "args": ["25"]}
+{"cmd": "face", "args": ["413", "2"]}
 {"cmd": "print", "args": ["女性１", "嘻嘻嘻……♪"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["411"]}
 {"cmd": "bust", "args": ["411", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_042"]}
-{"cmd": "face", "args": ["411", "1"]}
+{"cmd": "face", "args": ["411", "2"]}
 {"cmd": "print", "args": ["女性２", "流口水……♪"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["女性２", "\n該、"]}
+{"cmd": "print", "args": ["女性２", "\n"]}
+{"cmd": "face", "args": ["411", "6"]}
+{"cmd": "print", "args": ["女性２", "該、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["女性２", "該怎麼辦……？"]}
 {"cmd": "touch", "args": []}
@@ -717,13 +806,14 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "6"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_043"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["exclamation1_R", "104512", "-5", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "那、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "那個……"]}
@@ -738,24 +828,26 @@
 {"cmd": "fadeout", "args": ["104512", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01", "180"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["311", "LC", "1"]}
-{"cmd": "chara_full", "args": ["1011", "RC", "1"]}
+{"cmd": "chara_full", "args": ["311", "LC", "6"]}
+{"cmd": "chara_full", "args": ["1011", "RC", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["311"]}
 {"cmd": "bust", "args": ["311", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_044"]}
-{"cmd": "face", "args": ["311", "1"]}
+{"cmd": "face", "args": ["311", "6"]}
 {"cmd": "print", "args": ["男性１", "看看牠那兇惡的外表……！"]}
 {"cmd": "wait", "args": ["60"]}
-{"cmd": "print", "args": ["男性１", "\n那副身軀展開的攻擊……"]}
+{"cmd": "print", "args": ["男性１", "\n"]}
+{"cmd": "face", "args": ["311", "2"]}
+{"cmd": "print", "args": ["男性１", "那副身軀展開的攻擊……"]}
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["男性１", "真叫人感興趣……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["1011"]}
 {"cmd": "bust", "args": ["1011", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_045"]}
-{"cmd": "face", "args": ["1011", "1"]}
+{"cmd": "face", "args": ["1011", "2"]}
 {"cmd": "print", "args": ["男性２", "嗯……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["男性２", "我也知道牠很危險，"]}
@@ -769,13 +861,14 @@
 {"cmd": "fadeout_all", "args": ["30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "6"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_046"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "啊……！"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "\n城裡的人"]}
@@ -785,31 +878,35 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_047"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "都是空花的錯……！"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "\n在他們受到傷害之前，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "在他們受到傷害之前，"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["黑暗空花", "空花必須想出辦法……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_048"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "可是……"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "\n只有魔法少女的攻擊"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["黑暗空花", "才能傷害反逆獸……！"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n現在空花的黑暗之力，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "現在空花的黑暗力量，"]}
 {"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["黑暗空花", "只會讓他們受到更多傷害而已……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_049"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "該、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "該怎麼辦……？"]}
@@ -817,7 +914,8 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_050"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["question1_R", "104512", "115", "495", "se_adv_emote_question_01"]}
 {"cmd": "print", "args": ["黑暗空花", "奇怪？"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n虐待狂先生……？"]}
@@ -831,11 +929,13 @@
 {"cmd": "camera_zoom", "args": ["1.2", "5"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "effect_delete", "args": ["0009"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
 {"cmd": "camera_zoom", "args": ["1", "1"]}
 {"cmd": "effect", "args": ["0001", "se_adv_weapon_sword_hit_01"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "background", "args": ["500012"]}
+{"cmd": "effect", "args": ["0077"]}
 {"cmd": "chara_full", "args": ["1611", "C", "1"]}
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_04"]}
@@ -850,13 +950,13 @@
 {"cmd": "fadeout", "args": ["1611", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "6"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_051"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生！？"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n你怎麼跑去攻擊反逆獸……！？"]}
@@ -864,7 +964,8 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_052"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "不行啦，虐待狂先生！"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["黑暗空花", "\n一般的攻擊對反逆獸……！"]}
@@ -888,21 +989,24 @@
 {"cmd": "scale", "args": ["1611", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["1611", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_weapon_sword_whiff_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_claw_repel_01"]}
 {"cmd": "effect", "args": ["0028"]}
 {"cmd": "wait", "args": ["5"]}
 {"cmd": "se", "args": ["se_adv_weapon_sword_repel_01"]}
 {"cmd": "effect", "args": ["0045"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "background", "args": ["500012"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "effect", "args": ["0077"]}
+{"cmd": "chara_full", "args": ["104512", "C", "6"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_053"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["exclamation1_R", "104512", "-5", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "啊！"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "\n虐待狂先生！"]}
@@ -910,10 +1014,10 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_054"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "該怎麼辦……"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["黑暗空花", "呃……！"]}
+{"cmd": "print", "args": ["黑暗空花", "那個……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bright_change", "args": ["1", "50"]}
@@ -923,7 +1027,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_055"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "3"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生！"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "\n沒時間……"]}
@@ -948,19 +1052,19 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect", "args": ["0009"]}
-{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
+{"cmd": "se", "args": ["se_adv_step_monster_move_01"]}
 {"cmd": "scale", "args": ["1611", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["1611", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "3"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_056"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "3"]}
 {"cmd": "print", "args": ["黑暗空花", "嘿──────！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -969,24 +1073,26 @@
 {"cmd": "scale", "args": ["104512", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["104512", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_weapon_sword_whiff_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_claw_hit_01"]}
 {"cmd": "effect", "args": ["0028"]}
 {"cmd": "wait", "args": ["5"]}
 {"cmd": "background", "args": ["500012"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "scale", "args": ["104512", "1.3", "2"]}
-{"cmd": "fadein", "args": ["104512", "15"]}
+{"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "se", "args": ["se_adv_kick_ground_01"]}
 {"cmd": "se", "args": ["se_adv_sliding_dirt_01"]}
-{"cmd": "scale", "args": ["104512", "1", "2", "5"]}
+{"cmd": "scale", "args": ["104512", "1", "2", "10"]}
+{"cmd": "effect", "args": ["0077"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_057"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "唔……！"]}
-{"cmd": "wait", "args": ["15"]}
+{"cmd": "shake", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "\n這、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "這招有效……！"]}
@@ -994,7 +1100,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_058"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "你、"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "你還好嗎？虐待狂先生！"]}
@@ -1006,7 +1112,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_059"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "不、"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["黑暗空花", "不用客氣……！"]}
@@ -1016,15 +1122,19 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_060"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["黑暗空花", "要不是空花輸給自己的慾望，"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n早就能去對付反逆獸了……！"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "eye_open", "args": ["True"]}
+{"cmd": "print", "args": ["黑暗空花", "早就能去對付反逆獸了……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_061"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "對不起，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "空花完全沒派上用場……！"]}
@@ -1032,7 +1142,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_062"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "3"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生，"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "你和其他城裡的人先逃走吧。"]}
@@ -1043,13 +1153,15 @@
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "\n空花可以幫大家爭取逃跑的時間……！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "6.5", "1"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_063"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "3"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "空花在這裡！"]}
 {"cmd": "wait", "args": ["25"]}
-{"cmd": "print", "args": ["黑暗空花", "\n反逆獸！"]}
+{"cmd": "print", "args": ["黑暗空花", "\n反逆獸先生！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["104512", "30"]}
@@ -1059,6 +1171,7 @@
 {"cmd": "fadein", "args": ["1611", "30"]}
 {"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M131_Short", "0", "0", "0", "0.5"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -1066,23 +1179,26 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect", "args": ["0009"]}
-{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
+{"cmd": "se", "args": ["se_adv_step_monster_move_01"]}
 {"cmd": "scale", "args": ["1611", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["1611", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_weapon_sword_whiff_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_claw_hit_01"]}
 {"cmd": "effect", "args": ["0028"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "background", "args": ["500012"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "effect", "args": ["0077"]}
+{"cmd": "chara_full", "args": ["104512", "C", "6"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_064"]}
-{"cmd": "face", "args": ["104512", "1"]}
-{"cmd": "print", "args": ["黑暗空花", "嗚欸！？"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "print", "args": ["黑暗空花", "嗚欸欸欸！？"]}
+{"cmd": "shake", "args": ["104512"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["104512", "30"]}
@@ -1093,29 +1209,32 @@
 {"cmd": "se", "args": ["se_adv_creature_cmn_01"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["1611"]}
-{"cmd": "bust", "args": ["1611", "1"]}
+{"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
 {"cmd": "print", "args": ["反逆獸", "──嗄喔喔喔喔喔！！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect", "args": ["0009"]}
-{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
+{"cmd": "se", "args": ["se_adv_step_monster_move_01"]}
 {"cmd": "scale", "args": ["1611", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["1611", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
 {"cmd": "bg_color", "args": ["0", "0", "0"]}
-{"cmd": "se", "args": ["se_adv_weapon_sword_whiff_01"]}
+{"cmd": "se", "args": ["se_adv_weapon_claw_hit_01"]}
 {"cmd": "effect", "args": ["0028"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "background", "args": ["500012"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "effect", "args": ["0077"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_065"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "嗚……！"]}
+{"cmd": "shake", "args": ["104512"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "fadeout", "args": ["104512", "30"]}
@@ -1132,13 +1251,13 @@
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "effect", "args": ["0009"]}
-{"cmd": "se", "args": ["se_adv_stepadd_armor_norm_01_move_01"]}
+{"cmd": "se", "args": ["se_adv_step_monster_move_01"]}
 {"cmd": "scale", "args": ["1611", "1.2", "2", "10"]}
 {"cmd": "fadeout", "args": ["1611", "10"]}
 {"cmd": "effect_delete", "args": ["0009"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["104512", "C", "1"]}
+{"cmd": "chara_full", "args": ["104512", "C", "4"]}
 {"cmd": "fadein", "args": ["104512", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "choice", "args": ["我要和空花一起戰鬥！", "8"]}
@@ -1146,28 +1265,34 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_066"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["surprise1_L", "104512", "140", "555", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_067"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "為什麼……！？"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "\n請你快點逃走……！"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "請你快點逃走……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_068"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "說到底，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "這一切都怪空花"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "沒辦法在關鍵的時候派上用場！"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n放著魔法少女的任務不管，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "print", "args": ["黑暗空花", "放著魔法少女的任務不管，"]}
 {"cmd": "wait", "args": ["50"]}
 {"cmd": "print", "args": ["黑暗空花", "\n整天依賴你、"]}
 {"cmd": "wait", "args": ["30"]}
@@ -1178,21 +1303,25 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_069"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["黑暗空花", "所以，"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "至少現在"]}
+{"cmd": "eye_open", "args": ["True"]}
+{"cmd": "print", "args": ["黑暗空花", "至少現在，"]}
 {"cmd": "wait", "args": ["35"]}
-{"cmd": "print", "args": ["黑暗空花", "\n讓空花"]}
+{"cmd": "print", "args": ["黑暗空花", "\n請讓空花"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "來保護你！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "1.5"]}
 {"cmd": "choice", "args": ["我也想要保護妳！", "9"]}
 {"cmd": "tag", "args": ["9"]}
+{"cmd": "bgm", "args": ["bgm_M175_Ver2", "0", "0", "1", "0.5"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_070"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "什麼……？"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "\n你要保護……"]}
@@ -1202,29 +1331,31 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_071"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "4"]}
 {"cmd": "print", "args": ["黑暗空花", "可、"]}
 {"cmd": "wait", "args": ["10"]}
+{"cmd": "nod", "args": ["104512"]}
 {"cmd": "print", "args": ["黑暗空花", "可是，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "都是空花無法戰勝慾望，"]}
 {"cmd": "wait", "args": ["50"]}
-{"cmd": "print", "args": ["黑暗空花", "\n才會墮入黑暗，"]}
+{"cmd": "print", "args": ["黑暗空花", "\n才會染上黑暗，"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "給人添麻煩……"]}
 {"cmd": "touch", "args": []}
-{"cmd": "choice", "args": ["就算墮入黑暗，妳還是妳。", "10"]}
+{"cmd": "choice", "args": ["就算染上黑暗，妳還是妳。", "10"]}
 {"cmd": "tag", "args": ["10"]}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_072"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
+{"cmd": "emotion", "args": ["exclamation1_R", "104512", "-5", "650", "se_adv_emote_common_01"]}
 {"cmd": "print", "args": ["黑暗空花", "……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_073"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "就算空花這麼糟糕……"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "你也願意原諒空花嗎……？"]}
@@ -1237,7 +1368,7 @@
 {"cmd": "focus", "args": ["104512"]}
 {"cmd": "bust", "args": ["104512", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_074"]}
-{"cmd": "face", "args": ["104512", "1"]}
+{"cmd": "face", "args": ["104512", "6"]}
 {"cmd": "print", "args": ["黑暗空花", "這、"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["黑暗空花", "這是為什麼呢……？"]}
@@ -1246,31 +1377,42 @@
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "\n而且還是命懸一線的危機……"]}
 {"cmd": "wait", "args": ["35"]}
+{"cmd": "face", "args": ["104512", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "空花……"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "空花卻……"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3", "1"]}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bright_change", "args": ["1", "100"]}
 {"cmd": "change_window", "args": ["1"]}
 {"cmd": "vo_effect", "args": ["0"]}
-{"cmd": "fadeout", "args": ["104512", "30"]}
+{"cmd": "effect_delete", "args": ["0077", "15"]}
+{"cmd": "se", "args": ["se_adv_magical_transform_01"]}
+{"cmd": "effect", "args": ["0099"]}
+{"cmd": "wait", "args": ["55"]}
+{"cmd": "fadeout", "args": ["104512", "1"]}
+{"cmd": "se", "args": ["se_adv_whiteout_01"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "bg_color", "args": ["255", "255", "255"]}
 {"cmd": "still", "args": ["119100301"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "effect", "args": ["0022", "se_adv_happy_particle_01"]}
+{"cmd": "text_size", "args": ["30"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "window_visible", "args": ["true"]}
+{"cmd": "bgm", "args": ["bgm_M527"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_075"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "5"]}
 {"cmd": "print", "args": ["黑暗空花", "心動不已～～～～～～～～～～～♪"]}
 {"cmd": "touch", "args": []}
+{"cmd": "text_size", "args": ["23"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_076"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "從心底湧出的"]}
 {"cmd": "wait", "args": ["55"]}
 {"cmd": "print", "args": ["黑暗空花", "這股力量……！"]}
@@ -1278,7 +1420,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_077"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "比妄想更強，"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["黑暗空花", "讓整顆心雀躍起來的感情……！"]}
@@ -1286,7 +1428,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_078"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "溫暖"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "又讓人心癢癢的，"]}
@@ -1296,29 +1438,32 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_079"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "這就是……"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_080"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "5"]}
 {"cmd": "print", "args": ["黑暗空花", "──愛與"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "print", "args": ["黑暗空花", "希望！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "white_out", "args": ["1", "1"]}
+{"cmd": "effect_delete", "args": ["0022"]}
 {"cmd": "background", "args": ["500012"]}
 {"cmd": "still", "args": ["end"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "chara_full", "args": ["1611", "C", "1"]}
 {"cmd": "fadein", "args": ["1611", "30"]}
+{"cmd": "se", "args": ["se_adv_creature_cmn_02"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "0"]}
 {"cmd": "face", "args": ["1611", "1"]}
+{"cmd": "emotion", "args": ["surprise1_L", "1611", "190", "515", "se_adv_emote_nortice_02"]}
 {"cmd": "print", "args": ["反逆獸", "！？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -1332,6 +1477,7 @@
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_081"]}
 {"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "nod", "args": ["119111"]}
 {"cmd": "print", "args": ["黑暗空花", "讓你久等了，"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生！"]}
@@ -1340,9 +1486,12 @@
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_082"]}
 {"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "eye_open", "args": ["False"]}
 {"cmd": "print", "args": ["黑暗空花", "你讓空花感受到的心情。"]}
 {"cmd": "wait", "args": ["45"]}
-{"cmd": "print", "args": ["黑暗空花", "\n讓空花……"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "eye_open", "args": ["True"]}
+{"cmd": "print", "args": ["黑暗空花", "讓空花……"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["黑暗空花", "整顆心都雀躍起來了……！"]}
 {"cmd": "touch", "args": []}
@@ -1357,7 +1506,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_084"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "請你看好了，"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "虐待狂先生！"]}
@@ -1383,14 +1532,14 @@
 {"cmd": "fadeout", "args": ["1611", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["119111", "C", "1"]}
+{"cmd": "chara_full", "args": ["119111", "C", "3"]}
 {"cmd": "fadein", "args": ["119111", "30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_085"]}
-{"cmd": "face", "args": ["119111", "1"]}
-{"cmd": "print", "args": ["黑暗空花", "反逆獸！"]}
+{"cmd": "face", "args": ["119111", "3"]}
+{"cmd": "print", "args": ["黑暗空花", "反逆獸先生！"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["黑暗空花", "\n現在空花"]}
 {"cmd": "wait", "args": ["25"]}
@@ -1399,7 +1548,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_086"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "3"]}
 {"cmd": "print", "args": ["黑暗空花", "空花是正義的魔法少女，"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["黑暗空花", "會守護人們的笑容！"]}
@@ -1407,17 +1556,18 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_087"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "3"]}
+{"cmd": "nod", "args": ["119111"]}
 {"cmd": "print", "args": ["黑暗空花", "所以空花"]}
 {"cmd": "wait", "args": ["20"]}
-{"cmd": "print", "args": ["黑暗空花", "會努力打敗你……！"]}
+{"cmd": "print", "args": ["黑暗空花", "會努力打敗你！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["為空花打氣。", "11"]}
 {"cmd": "tag", "args": ["11"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_088"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "謝謝你～！"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["黑暗空花", "\n嘻嘻嘻……"]}
@@ -1430,14 +1580,15 @@
 {"cmd": "fadeout", "args": ["119111", "30"]}
 {"cmd": "effect", "args": ["0039", "se_adv_transition_01"]}
 {"cmd": "wait", "args": ["15"]}
-{"cmd": "chara_full", "args": ["413", "LC", "1"]}
-{"cmd": "chara_full", "args": ["411", "RC", "1"]}
+{"cmd": "chara_full", "args": ["413", "LC", "6"]}
+{"cmd": "chara_full", "args": ["411", "RC", "6"]}
 {"cmd": "fadein_all", "args": ["30"]}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["413"]}
 {"cmd": "bust", "args": ["413", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_089"]}
-{"cmd": "face", "args": ["413", "1"]}
+{"cmd": "face", "args": ["413", "6"]}
+{"cmd": "emotion", "args": ["question1_R", "413", "105", "515", "se_adv_emote_question_01"]}
 {"cmd": "print", "args": ["女性１", "那光芒是……！"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["411"]}
@@ -1456,6 +1607,7 @@
 {"cmd": "bust", "args": ["311", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_091"]}
 {"cmd": "face", "args": ["311", "1"]}
+{"cmd": "nod", "args": ["311"]}
 {"cmd": "print", "args": ["男性１", "是魔法少女！"]}
 {"cmd": "wait", "args": ["35"]}
 {"cmd": "print", "args": ["男性１", "\n那就是"]}
@@ -1485,21 +1637,26 @@
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["路上的人們", "\n魔法少女────！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["stop", "3.7"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_094"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
+{"cmd": "nod", "args": ["119111"]}
 {"cmd": "print", "args": ["黑暗空花", "包在我身上～～～！"]}
 {"cmd": "touch", "args": []}
+{"cmd": "bgm", "args": ["bgm_M319", "0", "0", "1", "0.1"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_095"]}
 {"cmd": "face", "args": ["119111", "1"]}
 {"cmd": "print", "args": ["黑暗空花", "愛與希望，"]}
 {"cmd": "wait", "args": ["40"]}
-{"cmd": "print", "args": ["黑暗空花", "然後再混進一點點黑暗之力！"]}
+{"cmd": "print", "args": ["黑暗空花", "然後再混進一點點黑暗力量！"]}
 {"cmd": "wait", "args": ["70"]}
-{"cmd": "print", "args": ["黑暗空花", "\n看我的"]}
+{"cmd": "print", "args": ["黑暗空花", "\n"]}
+{"cmd": "face", "args": ["119111", "2"]}
+{"cmd": "print", "args": ["黑暗空花", "看我的"]}
 {"cmd": "wait", "args": ["25"]}
 {"cmd": "print", "args": ["黑暗空花", "必殺技──！"]}
 {"cmd": "touch", "args": []}
@@ -1510,22 +1667,29 @@
 {"cmd": "print", "args": ["路上的人們", "……黑暗？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
+{"cmd": "fadeout", "args": ["119111", "30"]}
 {"cmd": "white_out", "args": ["1", "1"]}
 {"cmd": "bg_color", "args": ["255", "255", "255"]}
 {"cmd": "still_unit", "args": ["119131"]}
 {"cmd": "wait", "args": ["15"]}
+{"cmd": "effect", "args": ["0022", "se_adv_happy_particle_01"]}
+{"cmd": "text_size", "args": ["30"]}
 {"cmd": "white_in", "args": []}
 {"cmd": "window_visible", "args": ["true"]}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_097"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "5"]}
 {"cmd": "print", "args": ["黑暗空花", "空花‧"]}
 {"cmd": "wait", "args": ["20"]}
 {"cmd": "print", "args": ["黑暗空花", "被虐狂‧"]}
 {"cmd": "wait", "args": ["20"]}
+{"cmd": "se", "args": ["se_adv_magic_kaiser_03"]}
 {"cmd": "print", "args": ["黑暗空花", "光────────束！"]}
+{"cmd": "se", "args": ["se_adv_magic_kaiser_04"]}
 {"cmd": "touch", "args": []}
+{"cmd": "text_size", "args": ["23"]}
+{"cmd": "se", "args": ["se_adv_creature_cmn_08"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "1"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -1540,7 +1704,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_099"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "2"]}
 {"cmd": "print", "args": ["黑暗空花", "力量湧出來了……！"]}
 {"cmd": "wait", "args": ["65"]}
 {"cmd": "print", "args": ["黑暗空花", "\n嘻嘻嘻……"]}
@@ -1552,9 +1716,10 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_100"]}
-{"cmd": "face", "args": ["119111", "1"]}
-{"cmd": "print", "args": ["黑暗空花", "再更興奮一點吧♪"]}
+{"cmd": "face", "args": ["119111", "5"]}
+{"cmd": "print", "args": ["黑暗空花", "再更更加興奮吧♪"]}
 {"cmd": "touch", "args": []}
+{"cmd": "se", "args": ["se_adv_creature_cmn_07"]}
 {"cmd": "focus", "args": ["1611"]}
 {"cmd": "bust", "args": ["1611", "1"]}
 {"cmd": "face", "args": ["1611", "1"]}
@@ -1569,7 +1734,7 @@
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_102"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "5"]}
 {"cmd": "print", "args": ["黑暗空花", "各位，"]}
 {"cmd": "wait", "args": ["45"]}
 {"cmd": "print", "args": ["黑暗空花", "和空花一起"]}
@@ -1579,16 +1744,23 @@
 {"cmd": "focus", "args": ["0"]}
 {"cmd": "bust", "args": ["0", "0"]}
 {"cmd": "face", "args": ["0", "1"]}
-{"cmd": "print", "args": ["旁白", "就這樣，在黑暗被虐狂兼正義的魔法少女──\n空花的活躍下，反逆獸被解決掉了。\n城裡的人們重新露出笑容，城市也恢復了和平。"]}
+{"cmd": "print", "args": ["旁白", "就這樣，在黑暗被虐狂兼正義的魔法少女──"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["旁白", "\n空花的活躍下，反逆獸被解決掉了。"]}
+{"cmd": "wait", "args": ["15"]}
+{"cmd": "print", "args": ["旁白", "\n城裡的人們重新露出笑容，城市也恢復了和平。"]}
+{"cmd": "wait", "args": ["15"]}
 {"cmd": "touch", "args": []}
 {"cmd": "focus", "args": ["119111"]}
 {"cmd": "bust", "args": ["119111", "1"]}
 {"cmd": "vo", "args": ["vo_adv_1191003_103"]}
-{"cmd": "face", "args": ["119111", "1"]}
+{"cmd": "face", "args": ["119111", "5"]}
 {"cmd": "print", "args": ["黑暗空花", "嘻嘻嘻～♪"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
-{"cmd": "amb_stop", "args": ["1"]}
+{"cmd": "bgm", "args": ["stop", "1", "1"]}
+{"cmd": "se_pause", "args": ["amb_adv_outdoors_night_01", "1"]}
 {"cmd": "black_out", "args": ["1", "1"]}
+{"cmd": "effect_delete", "args": ["0022"]}
 {"cmd": "still_unit", "args": ["end"]}
 {"cmd": "end", "args": []}
