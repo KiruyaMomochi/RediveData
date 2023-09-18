@@ -7,7 +7,7 @@
 {"cmd": "focus", "args": ["0"]}
 {"cmd": "bust", "args": ["0", "0"]}
 {"cmd": "face", "args": ["0", "1"]}
-{"cmd": "print", "args": ["旁白", "雪參加了蘭德索爾的選美活動。"]}
+{"cmd": "print", "args": ["旁白", "雪參加了蘭德索爾美女選拔活動。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
 {"cmd": "bgm", "args": ["bgm_M36", "0", "0", "1"]}
@@ -18,7 +18,7 @@
 {"cmd": "bust", "args": ["311", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1008006_000"]}
 {"cmd": "face", "args": ["311", "1"]}
-{"cmd": "print", "args": ["司儀", "優勝者，是第8號參賽者！"]}
+{"cmd": "print", "args": ["司儀", "優勝者，是第八號參賽者！"]}
 {"cmd": "wait", "args": ["40"]}
 {"cmd": "print", "args": ["司儀", "\n雪！！"]}
 {"cmd": "touch", "args": []}
@@ -31,7 +31,7 @@
 {"cmd": "face", "args": ["100811", "6"]}
 {"cmd": "print", "args": ["雪", "我是優勝！？"]}
 {"cmd": "face", "args": ["100811", "2"]}
-{"cmd": "print", "args": ["雪", "太好了―！"]}
+{"cmd": "print", "args": ["雪", "太好了──！"]}
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["雪", "\n"]}
 {"cmd": "face", "args": ["100811", "1"]}
@@ -48,7 +48,7 @@
 {"cmd": "bust", "args": ["311", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1008006_002"]}
 {"cmd": "face", "args": ["311", "1"]}
-{"cmd": "print", "args": ["司儀", "接下來，就頒發給優勝者獎金，以及次獎的獎品――。"]}
+{"cmd": "print", "args": ["司儀", "接下來，就頒發給優勝者獎金，以及次獎的獎品──"]}
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "touch", "args": []}
 {"cmd": "window_visible", "args": ["false"]}
@@ -71,17 +71,17 @@
 {"cmd": "vo", "args": ["vo_adv_1008006_003"]}
 {"cmd": "face", "args": ["100811", "1"]}
 {"cmd": "emotion", "args": ["notice1_L", "100811", "-85", "525", "se_adv_emote_common_01"]}
-{"cmd": "print", "args": ["雪", "啊―，"]}
+{"cmd": "print", "args": ["雪", "啊──{0}。"]}
 {"cmd": "wait", "args": ["10"]}
-{"cmd": "print", "args": ["雪", "\n你有在看嗎？"]}
+{"cmd": "print", "args": ["雪", "\n你來看比賽了嗎？"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["雪", "\n"]}
 {"cmd": "face", "args": ["100811", "2"]}
-{"cmd": "print", "args": ["雪", "我在選美比賽得到優勝唷！"]}
+{"cmd": "print", "args": ["雪", "我在蘭德索爾美女選拔活動得到優勝唷！"]}
 {"cmd": "wait", "args": ["10"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["恭喜你。 你非常漂亮。", "1"]}
-{"cmd": "choice", "args": ["選美比賽……女孩子的比賽？", "2"]}
+{"cmd": "choice", "args": ["美女選拔活動……美女？", "2"]}
 {"cmd": "tag", "args": ["1"]}
 {"cmd": "focus", "args": ["100811"]}
 {"cmd": "bust", "args": ["100811", "0"]}
@@ -353,7 +353,7 @@
 {"cmd": "wait", "args": ["75"]}
 {"cmd": "print", "args": ["雪", "\n"]}
 {"cmd": "face", "args": ["100811", "2"]}
-{"cmd": "print", "args": ["雪", "那就問問這個人吧。"]}
+{"cmd": "print", "args": ["雪", "那就問問{0}吧。"]}
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["100811", "30"]}
@@ -369,9 +369,9 @@
 {"cmd": "wait", "args": ["30"]}
 {"cmd": "print", "args": ["分身雪", "\n"]}
 {"cmd": "face", "args": ["100811", "2"]}
-{"cmd": "print", "args": ["分身雪", "如果是這個人，就能清楚"]}
+{"cmd": "print", "args": ["分身雪", "如果是{0}，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["分身雪", "\n分出誰比較可愛了。"]}
+{"cmd": "print", "args": ["分身雪", "\n就能清楚分出誰比較可愛了。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["100811", "30"]}
 {"cmd": "effect", "args": ["0004", "se_adv_transition_01", "180"]}
@@ -382,7 +382,9 @@
 {"cmd": "bust", "args": ["100811", "0"]}
 {"cmd": "vo", "args": ["vo_adv_1008006_026"]}
 {"cmd": "face", "args": ["100811", "3"]}
-{"cmd": "print", "args": ["雪", "你認為我和分身，誰比較可愛？"]}
+{"cmd": "print", "args": ["雪", "{0}！\n你認為我和分身，"]}
+{"cmd": "wait", "args": ["30"]}
+{"cmd": "print", "args": ["雪", "誰比較可愛？"]}
 {"cmd": "touch", "args": []}
 {"cmd": "choice", "args": ["都很可愛喔。", "4"]}
 {"cmd": "choice", "args": ["這我沒有辦法選……", "5"]}
@@ -396,7 +398,7 @@
 {"cmd": "wait", "args": ["60"]}
 {"cmd": "print", "args": ["雪", "\n我是在問你可愛的我們之間，"]}
 {"cmd": "wait", "args": ["30"]}
-{"cmd": "print", "args": ["雪", "\n誰比較可愛。"]}
+{"cmd": "print", "args": ["雪", "\n誰才更可愛啊。"]}
 {"cmd": "touch", "args": []}
 {"cmd": "goto", "args": ["6"]}
 {"cmd": "tag", "args": ["5"]}
@@ -487,7 +489,7 @@
 {"cmd": "face", "args": ["100811", "6"]}
 {"cmd": "print", "args": ["雪", "啊！"]}
 {"cmd": "face", "args": ["100811", "3"]}
-{"cmd": "print", "args": ["雪", "你要去哪裡！？"]}
+{"cmd": "print", "args": ["雪", "{0}，你要去哪裡！？"]}
 {"cmd": "wait", "args": ["15"]}
 {"cmd": "touch", "args": []}
 {"cmd": "fadeout", "args": ["100811", "30"]}
